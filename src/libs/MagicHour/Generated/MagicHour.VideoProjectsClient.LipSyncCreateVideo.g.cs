@@ -45,23 +45,7 @@ namespace MagicHour
 
         /// <summary>
         /// Lip Sync<br/>
-        /// **What this API does**<br/>
-        /// Create the same Lip Sync you can make in the browser, but programmatically, so you can automate it, run it at scale, or connect it to your own app or workflow.<br/>
-        ///     <br/>
-        /// **Good for**<br/>
-        /// - Automation and batch processing  <br/>
-        /// - Adding lip sync into apps, pipelines, or tools  <br/>
-        /// **How it works (3 steps)**<br/>
-        /// 1) Upload your inputs (video, image, or audio) with [Generate Upload URLs](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls) and copy the `file_path`.  <br/>
-        /// 2) Send a request to create a lip sync job with the basic fields.  <br/>
-        /// 3) Check the job status until it's `complete`, then download the result from `downloads`.<br/>
-        /// **Key options**<br/>
-        /// - Inputs: usually a file, sometimes a YouTube link, depending on project type  <br/>
-        /// - Resolution: output size and plan requirements vary by workflow and model. Some workflows derive output size from the input video.<br/>
-        /// - Extra fields: e.g. `face_swap_mode`, `start_seconds`/`end_seconds`, or a text prompt  <br/>
-        /// **Cost**  <br/>
-        /// Credits are charged when the job is queued (`credits_charged` in the response). Tools billed per frame charge an estimate and settle to the frames that actually render once the job finishes; tools billed per second charge the final amount upfront. Failed jobs are refunded.<br/>
-        /// For detailed examples, see the [product page](https://magichour.ai/products/lip-sync).
+        /// Match the lip movements in existing speaker footage to supplied replacement audio while retaining the source scene and performance. Supply assets.audio_file_path, assets.video_source, the matching video_file_path or youtube_url, and start_seconds/end_seconds. For a still portrait and recording, use AI Talking Photo. To translate the source speech while preserving the speaker's voice and synchronizing lips in one job, use AI Video Translator instead. Costs credits and returns a project ID; poll GET /v1/video-projects/{id} for status and downloads. Read the parameter definitions for generation-mode, source-video and plan constraints, then review mouth timing and complete speech in the result.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -113,23 +97,7 @@ namespace MagicHour
         }
         /// <summary>
         /// Lip Sync<br/>
-        /// **What this API does**<br/>
-        /// Create the same Lip Sync you can make in the browser, but programmatically, so you can automate it, run it at scale, or connect it to your own app or workflow.<br/>
-        ///     <br/>
-        /// **Good for**<br/>
-        /// - Automation and batch processing  <br/>
-        /// - Adding lip sync into apps, pipelines, or tools  <br/>
-        /// **How it works (3 steps)**<br/>
-        /// 1) Upload your inputs (video, image, or audio) with [Generate Upload URLs](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls) and copy the `file_path`.  <br/>
-        /// 2) Send a request to create a lip sync job with the basic fields.  <br/>
-        /// 3) Check the job status until it's `complete`, then download the result from `downloads`.<br/>
-        /// **Key options**<br/>
-        /// - Inputs: usually a file, sometimes a YouTube link, depending on project type  <br/>
-        /// - Resolution: output size and plan requirements vary by workflow and model. Some workflows derive output size from the input video.<br/>
-        /// - Extra fields: e.g. `face_swap_mode`, `start_seconds`/`end_seconds`, or a text prompt  <br/>
-        /// **Cost**  <br/>
-        /// Credits are charged when the job is queued (`credits_charged` in the response). Tools billed per frame charge an estimate and settle to the frames that actually render once the job finishes; tools billed per second charge the final amount upfront. Failed jobs are refunded.<br/>
-        /// For detailed examples, see the [product page](https://magichour.ai/products/lip-sync).
+        /// Match the lip movements in existing speaker footage to supplied replacement audio while retaining the source scene and performance. Supply assets.audio_file_path, assets.video_source, the matching video_file_path or youtube_url, and start_seconds/end_seconds. For a still portrait and recording, use AI Talking Photo. To translate the source speech while preserving the speaker's voice and synchronizing lips in one job, use AI Video Translator instead. Costs credits and returns a project ID; poll GET /v1/video-projects/{id} for status and downloads. Read the parameter definitions for generation-mode, source-video and plan constraints, then review mouth timing and complete speech in the result.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -756,23 +724,7 @@ namespace MagicHour
         }
         /// <summary>
         /// Lip Sync<br/>
-        /// **What this API does**<br/>
-        /// Create the same Lip Sync you can make in the browser, but programmatically, so you can automate it, run it at scale, or connect it to your own app or workflow.<br/>
-        ///     <br/>
-        /// **Good for**<br/>
-        /// - Automation and batch processing  <br/>
-        /// - Adding lip sync into apps, pipelines, or tools  <br/>
-        /// **How it works (3 steps)**<br/>
-        /// 1) Upload your inputs (video, image, or audio) with [Generate Upload URLs](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls) and copy the `file_path`.  <br/>
-        /// 2) Send a request to create a lip sync job with the basic fields.  <br/>
-        /// 3) Check the job status until it's `complete`, then download the result from `downloads`.<br/>
-        /// **Key options**<br/>
-        /// - Inputs: usually a file, sometimes a YouTube link, depending on project type  <br/>
-        /// - Resolution: output size and plan requirements vary by workflow and model. Some workflows derive output size from the input video.<br/>
-        /// - Extra fields: e.g. `face_swap_mode`, `start_seconds`/`end_seconds`, or a text prompt  <br/>
-        /// **Cost**  <br/>
-        /// Credits are charged when the job is queued (`credits_charged` in the response). Tools billed per frame charge an estimate and settle to the frames that actually render once the job finishes; tools billed per second charge the final amount upfront. Failed jobs are refunded.<br/>
-        /// For detailed examples, see the [product page](https://magichour.ai/products/lip-sync).
+        /// Match the lip movements in existing speaker footage to supplied replacement audio while retaining the source scene and performance. Supply assets.audio_file_path, assets.video_source, the matching video_file_path or youtube_url, and start_seconds/end_seconds. For a still portrait and recording, use AI Talking Photo. To translate the source speech while preserving the speaker's voice and synchronizing lips in one job, use AI Video Translator instead. Costs credits and returns a project ID; poll GET /v1/video-projects/{id} for status and downloads. Read the parameter definitions for generation-mode, source-video and plan constraints, then review mouth timing and complete speech in the result.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
