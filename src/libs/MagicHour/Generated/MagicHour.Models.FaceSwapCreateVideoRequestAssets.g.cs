@@ -11,7 +11,7 @@ namespace MagicHour
     {
         /// <summary>
         /// Choose how to swap faces:<br/>
-        /// - **all-faces** (recommended) — swap all detected faces using one source image (`source_file_path` required)<br/>
+        /// - **all-faces** (recommended) — swap all detected faces using one replacement image<br/>
         /// - **individual-faces** — specify exact mappings using `face_mappings`<br/>
         /// Default Value: all-faces<br/>
         /// Example: all-faces
@@ -83,7 +83,7 @@ namespace MagicHour
         /// </param>
         /// <param name="faceSwapMode">
         /// Choose how to swap faces:<br/>
-        /// - **all-faces** (recommended) — swap all detected faces using one source image (`source_file_path` required)<br/>
+        /// - **all-faces** (recommended) — swap all detected faces using one replacement image<br/>
         /// - **individual-faces** — specify exact mappings using `face_mappings`<br/>
         /// Default Value: all-faces<br/>
         /// Example: all-faces
