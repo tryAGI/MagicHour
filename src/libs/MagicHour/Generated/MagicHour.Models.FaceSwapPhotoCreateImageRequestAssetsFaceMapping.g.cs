@@ -9,9 +9,7 @@ namespace MagicHour
     public sealed partial class FaceSwapPhotoCreateImageRequestAssetsFaceMapping
     {
         /// <summary>
-        /// The face detected from the image in `target_file_path`. The file name is in the format of `&lt;face_frame&gt;-&lt;face_index&gt;.png`. This value is corresponds to the response in the [face detection API](https://docs.magichour.ai/api-reference/files/get-face-detection-details).<br/>
-        /// * The face_frame is the frame number of the face in the target image. For images, the frame number is always 0.<br/>
-        /// * The face_index is the index of the face in the target image, starting from 0 going left to right.<br/>
+        /// Use the exact face `path` returned by [Get face detection details](https://docs.magichour.ai/api-reference/files/get-face-detection-details) for the target image or video.<br/>
         /// Example: api-assets/id/0-0.png
         /// </summary>
         /// <example>api-assets/id/0-0.png</example>
@@ -41,9 +39,7 @@ namespace MagicHour
         /// Initializes a new instance of the <see cref="FaceSwapPhotoCreateImageRequestAssetsFaceMapping" /> class.
         /// </summary>
         /// <param name="originalFace">
-        /// The face detected from the image in `target_file_path`. The file name is in the format of `&lt;face_frame&gt;-&lt;face_index&gt;.png`. This value is corresponds to the response in the [face detection API](https://docs.magichour.ai/api-reference/files/get-face-detection-details).<br/>
-        /// * The face_frame is the frame number of the face in the target image. For images, the frame number is always 0.<br/>
-        /// * The face_index is the index of the face in the target image, starting from 0 going left to right.<br/>
+        /// Use the exact face `path` returned by [Get face detection details](https://docs.magichour.ai/api-reference/files/get-face-detection-details) for the target image or video.<br/>
         /// Example: api-assets/id/0-0.png
         /// </param>
         /// <param name="newFace">
