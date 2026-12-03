@@ -16,11 +16,11 @@ namespace MagicHour
         /// * **`kling-4.0`**: 10000 characters.<br/>
         /// * **`ltx-2.5`**: 4000 characters.<br/>
         /// * **`minimax-h3`**: 20000 characters.<br/>
-        /// * **`seedance-1.5`**: 4000 characters.<br/>
-        /// * **`seedance-2.0`**: 4000 characters.<br/>
-        /// * **`seedance-2.0-fast`**: 4000 characters.<br/>
-        /// * **`seedance-2.0-mini`**: 4000 characters.<br/>
-        /// * **`seedance-2.5`**: 4000 characters.<br/>
+        /// * **`seedance-1.5`**: 10000 characters.<br/>
+        /// * **`seedance-2.0`**: 10000 characters.<br/>
+        /// * **`seedance-2.0-fast`**: 10000 characters.<br/>
+        /// * **`seedance-2.0-mini`**: 10000 characters.<br/>
+        /// * **`seedance-2.5`**: 10000 characters.<br/>
         /// * **`veo3.1`**: 2500 characters.<br/>
         /// * **`veo3.1-lite`**: 2500 characters.<br/>
         /// * **`wan-2.2`**: 10000 characters.<br/>
@@ -49,11 +49,11 @@ namespace MagicHour
         /// * **`kling-4.0`**: 10000 characters.<br/>
         /// * **`ltx-2.5`**: 4000 characters.<br/>
         /// * **`minimax-h3`**: 20000 characters.<br/>
-        /// * **`seedance-1.5`**: 4000 characters.<br/>
-        /// * **`seedance-2.0`**: 4000 characters.<br/>
-        /// * **`seedance-2.0-fast`**: 4000 characters.<br/>
-        /// * **`seedance-2.0-mini`**: 4000 characters.<br/>
-        /// * **`seedance-2.5`**: 4000 characters.<br/>
+        /// * **`seedance-1.5`**: 10000 characters.<br/>
+        /// * **`seedance-2.0`**: 10000 characters.<br/>
+        /// * **`seedance-2.0-fast`**: 10000 characters.<br/>
+        /// * **`seedance-2.0-mini`**: 10000 characters.<br/>
+        /// * **`seedance-2.5`**: 10000 characters.<br/>
         /// * **`veo3.1`**: 2500 characters.<br/>
         /// * **`veo3.1-lite`**: 2500 characters.<br/>
         /// * **`wan-2.2`**: 10000 characters.<br/>
