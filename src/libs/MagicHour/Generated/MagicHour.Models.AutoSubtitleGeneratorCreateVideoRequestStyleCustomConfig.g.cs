@@ -26,7 +26,7 @@ namespace MagicHour
         public double? FontSize { get; set; }
 
         /// <summary>
-        /// Font style (e.g., normal, italic, bold)<br/>
+        /// Use a style the selected Google Font offers. If it only offers Regular, set font_style to regular.<br/>
         /// Example: normal
         /// </summary>
         /// <example>normal</example>
@@ -100,7 +100,7 @@ namespace MagicHour
         /// Example: 24
         /// </param>
         /// <param name="fontStyle">
-        /// Font style (e.g., normal, italic, bold)<br/>
+        /// Use a style the selected Google Font offers. If it only offers Regular, set font_style to regular.<br/>
         /// Example: normal
         /// </param>
         /// <param name="textColor">
