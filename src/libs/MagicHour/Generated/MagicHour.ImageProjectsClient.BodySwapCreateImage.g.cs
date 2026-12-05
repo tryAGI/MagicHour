@@ -724,7 +724,7 @@ namespace MagicHour
         /// Example: My Body Swap image
         /// </param>
         /// <param name="resolution">
-        /// Output resolution. Determines credits charged for the run.<br/>
+        /// Output resolution. On Free, use 640px. Resolution determines the credits charged.<br/>
         /// Example: 640px
         /// </param>
         /// <param name="assets">

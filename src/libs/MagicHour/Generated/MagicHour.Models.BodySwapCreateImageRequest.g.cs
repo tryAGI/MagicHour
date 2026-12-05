@@ -18,7 +18,7 @@ namespace MagicHour
         public string? Name { get; set; }
 
         /// <summary>
-        /// Output resolution. Determines credits charged for the run.<br/>
+        /// Output resolution. On Free, use 640px. Resolution determines the credits charged.<br/>
         /// Example: 640px
         /// </summary>
         /// <example>640px</example>
@@ -44,7 +44,7 @@ namespace MagicHour
         /// Initializes a new instance of the <see cref="BodySwapCreateImageRequest" /> class.
         /// </summary>
         /// <param name="resolution">
-        /// Output resolution. Determines credits charged for the run.<br/>
+        /// Output resolution. On Free, use 640px. Resolution determines the credits charged.<br/>
         /// Example: 640px
         /// </param>
         /// <param name="assets">

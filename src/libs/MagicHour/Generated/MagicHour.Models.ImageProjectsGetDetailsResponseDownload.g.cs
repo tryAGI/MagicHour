@@ -9,17 +9,17 @@ namespace MagicHour
     public sealed partial class ImageProjectsGetDetailsResponseDownload
     {
         /// <summary>
-        /// Example: https://videos.magichour.ai/id/output.png
+        /// Example: https://d28dkohlqf5vwj.cloudfront.net/api-assets/playground/image-perfume.png
         /// </summary>
-        /// <example>https://videos.magichour.ai/id/output.png</example>
+        /// <example>https://d28dkohlqf5vwj.cloudfront.net/api-assets/playground/image-perfume.png</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("url")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string Url { get; set; }
 
         /// <summary>
-        /// Example: 2024-10-19T05:16:19.027Z
+        /// Example: 2099-01-01T00:00:00.000Z
         /// </summary>
-        /// <example>2024-10-19T05:16:19.027Z</example>
+        /// <example>2099-01-01T00:00:00.000Z</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("expires_at")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required global::System.DateTime ExpiresAt { get; set; }
@@ -34,10 +34,10 @@ namespace MagicHour
         /// Initializes a new instance of the <see cref="ImageProjectsGetDetailsResponseDownload" /> class.
         /// </summary>
         /// <param name="url">
-        /// Example: https://videos.magichour.ai/id/output.png
+        /// Example: https://d28dkohlqf5vwj.cloudfront.net/api-assets/playground/image-perfume.png
         /// </param>
         /// <param name="expiresAt">
-        /// Example: 2024-10-19T05:16:19.027Z
+        /// Example: 2099-01-01T00:00:00.000Z
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
