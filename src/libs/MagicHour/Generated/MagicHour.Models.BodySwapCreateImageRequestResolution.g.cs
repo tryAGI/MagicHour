@@ -4,7 +4,7 @@
 namespace MagicHour
 {
     /// <summary>
-    /// Output resolution. Determines credits charged for the run.<br/>
+    /// Output resolution. On Free, use 640px. Resolution determines the credits charged.<br/>
     /// Example: 640px
     /// </summary>
     public enum BodySwapCreateImageRequestResolution

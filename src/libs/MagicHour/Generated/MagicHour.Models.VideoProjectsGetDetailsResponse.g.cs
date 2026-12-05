@@ -60,18 +60,18 @@ namespace MagicHour
 
         /// <summary>
         /// The width of the final output video. A value of -1 indicates the width can be ignored.<br/>
-        /// Example: 512
+        /// Example: 1200
         /// </summary>
-        /// <example>512</example>
+        /// <example>1200</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("width")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required int Width { get; set; }
 
         /// <summary>
         /// The height of the final output video. A value of -1 indicates the height can be ignored.<br/>
-        /// Example: 960
+        /// Example: 674
         /// </summary>
-        /// <example>960</example>
+        /// <example>674</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("height")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required int Height { get; set; }
@@ -166,11 +166,11 @@ namespace MagicHour
         /// <param name="createdAt"></param>
         /// <param name="width">
         /// The width of the final output video. A value of -1 indicates the width can be ignored.<br/>
-        /// Example: 512
+        /// Example: 1200
         /// </param>
         /// <param name="height">
         /// The height of the final output video. A value of -1 indicates the height can be ignored.<br/>
-        /// Example: 960
+        /// Example: 674
         /// </param>
         /// <param name="enabled">
         /// Whether this resource is active. If false, it is deleted.

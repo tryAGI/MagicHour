@@ -1196,10 +1196,6 @@ namespace MagicHour
         /// <summary>
         ///
         /// </summary>
-        DaveGrohl,
-        /// <summary>
-        ///
-        /// </summary>
         DaveRubin,
         /// <summary>
         ///
@@ -7291,7 +7287,6 @@ namespace MagicHour
                 AiVoiceGeneratorCreateAudioRequestStyleVoiceName.DaveRapper => "Dave (rapper)",
                 AiVoiceGeneratorCreateAudioRequestStyleVoiceName.DaveBautista => "Dave Bautista",
                 AiVoiceGeneratorCreateAudioRequestStyleVoiceName.DaveChappelle => "Dave Chappelle",
-                AiVoiceGeneratorCreateAudioRequestStyleVoiceName.DaveGrohl => "Dave Grohl",
                 AiVoiceGeneratorCreateAudioRequestStyleVoiceName.DaveRubin => "Dave Rubin",
                 AiVoiceGeneratorCreateAudioRequestStyleVoiceName.DavidAttenborough => "David Attenborough",
                 AiVoiceGeneratorCreateAudioRequestStyleVoiceName.DavidBeckham => "David Beckham",
@@ -9044,7 +9039,6 @@ namespace MagicHour
                 "Dave (rapper)" => AiVoiceGeneratorCreateAudioRequestStyleVoiceName.DaveRapper,
                 "Dave Bautista" => AiVoiceGeneratorCreateAudioRequestStyleVoiceName.DaveBautista,
                 "Dave Chappelle" => AiVoiceGeneratorCreateAudioRequestStyleVoiceName.DaveChappelle,
-                "Dave Grohl" => AiVoiceGeneratorCreateAudioRequestStyleVoiceName.DaveGrohl,
                 "Dave Rubin" => AiVoiceGeneratorCreateAudioRequestStyleVoiceName.DaveRubin,
                 "David Attenborough" => AiVoiceGeneratorCreateAudioRequestStyleVoiceName.DavidAttenborough,
                 "David Beckham" => AiVoiceGeneratorCreateAudioRequestStyleVoiceName.DavidBeckham,

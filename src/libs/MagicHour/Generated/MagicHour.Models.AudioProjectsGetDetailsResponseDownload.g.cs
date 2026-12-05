@@ -9,17 +9,17 @@ namespace MagicHour
     public sealed partial class AudioProjectsGetDetailsResponseDownload
     {
         /// <summary>
-        /// Example: https://videos.magichour.ai/id/output.wav
+        /// Example: https://docs.magichour.ai/get-started/images/voicegeneratorexample1.mp3
         /// </summary>
-        /// <example>https://videos.magichour.ai/id/output.wav</example>
+        /// <example>https://docs.magichour.ai/get-started/images/voicegeneratorexample1.mp3</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("url")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string Url { get; set; }
 
         /// <summary>
-        /// Example: 2024-10-19T05:16:19.027Z
+        /// Example: 2099-01-01T00:00:00.000Z
         /// </summary>
-        /// <example>2024-10-19T05:16:19.027Z</example>
+        /// <example>2099-01-01T00:00:00.000Z</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("expires_at")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required global::System.DateTime ExpiresAt { get; set; }
@@ -34,10 +34,10 @@ namespace MagicHour
         /// Initializes a new instance of the <see cref="AudioProjectsGetDetailsResponseDownload" /> class.
         /// </summary>
         /// <param name="url">
-        /// Example: https://videos.magichour.ai/id/output.wav
+        /// Example: https://docs.magichour.ai/get-started/images/voicegeneratorexample1.mp3
         /// </param>
         /// <param name="expiresAt">
-        /// Example: 2024-10-19T05:16:19.027Z
+        /// Example: 2099-01-01T00:00:00.000Z
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
