@@ -171,6 +171,7 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateVideoTool), TypeInfoPropertyName = "EstimateVideoTool2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioTool), TypeInfoPropertyName = "EstimateAudioTool2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListType), TypeInfoPropertyName = "SavedItemsListType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListStatus), TypeInfoPropertyName = "VideoProjectsListStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.AccountGetResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.AccountGetResponseTier), TypeInfoPropertyName = "AccountGetResponseTier2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.AccountGetResponseSubscription))]
@@ -293,6 +294,23 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode5), TypeInfoPropertyName = "FaceDetectionDetectFacesResponseCode52")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponse7))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode6), TypeInfoPropertyName = "FaceDetectionDetectFacesResponseCode62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::MagicHour.VideoProjectsListResponseItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseItemStatus), TypeInfoPropertyName = "VideoProjectsListResponseItemStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseCode), TypeInfoPropertyName = "VideoProjectsListResponseCode2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseCode2), TypeInfoPropertyName = "VideoProjectsListResponseCode22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponse4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseCode3), TypeInfoPropertyName = "VideoProjectsListResponseCode32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseNextAction))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseNextActionType), TypeInfoPropertyName = "VideoProjectsListResponseNextActionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseNextActionReason), TypeInfoPropertyName = "VideoProjectsListResponseNextActionReason2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponse5))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseCode4), TypeInfoPropertyName = "VideoProjectsListResponseCode42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponse6))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseCode5), TypeInfoPropertyName = "VideoProjectsListResponseCode52")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseStatus), TypeInfoPropertyName = "VideoProjectsGetDetailsResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseError))]
@@ -491,6 +509,16 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.ImageToVideoCreateVideoResponseCode), TypeInfoPropertyName = "ImageToVideoCreateVideoResponseCode2_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.ImageToVideoCreateVideoResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.ImageToVideoCreateVideoResponseCode2), TypeInfoPropertyName = "ImageToVideoCreateVideoResponseCode22")]
+    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.ImageToVideoCreateVideoResponse4))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.ImageToVideoCreateVideoResponseCode3), TypeInfoPropertyName = "ImageToVideoCreateVideoResponseCode32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.ImageToVideoCreateVideoResponseNextAction))]
@@ -509,16 +537,6 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.LipSyncCreateVideoResponseCode2), TypeInfoPropertyName = "LipSyncCreateVideoResponseCode22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.LipSyncCreateVideoResponse4))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.LipSyncCreateVideoResponseCode3), TypeInfoPropertyName = "LipSyncCreateVideoResponseCode32")]
-    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.LipSyncCreateVideoResponseNextAction))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.LipSyncCreateVideoResponseNextActionType), TypeInfoPropertyName = "LipSyncCreateVideoResponseNextActionType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.LipSyncCreateVideoResponseNextActionReason), TypeInfoPropertyName = "LipSyncCreateVideoResponseNextActionReason2")]
@@ -955,6 +973,7 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateVideoTool?), TypeInfoPropertyName = "NullableEstimateVideoTool2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioTool?), TypeInfoPropertyName = "NullableEstimateAudioTool2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListType?), TypeInfoPropertyName = "NullableSavedItemsListType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListStatus?), TypeInfoPropertyName = "NullableVideoProjectsListStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.AccountGetResponseTier?), TypeInfoPropertyName = "NullableAccountGetResponseTier2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.AccountGetResponseSubscriptionStatus?), TypeInfoPropertyName = "NullableAccountGetResponseSubscriptionStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.AccountGetResponseSubscriptionBillingInterval?), TypeInfoPropertyName = "NullableAccountGetResponseSubscriptionBillingInterval2")]
@@ -1000,25 +1019,6 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionGetDetailsResponseNextActionReason?), TypeInfoPropertyName = "NullableFaceDetectionGetDetailsResponseNextActionReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionGetDetailsResponseCode4?), TypeInfoPropertyName = "NullableFaceDetectionGetDetailsResponseCode42")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionGetDetailsResponseCode5?), TypeInfoPropertyName = "NullableFaceDetectionGetDetailsResponseCode52")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionGetDetailsResponseCode6?), TypeInfoPropertyName = "NullableFaceDetectionGetDetailsResponseCode62")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseCode2_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode2?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseCode22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode3?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseCode32")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseNextActionType?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseNextActionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseNextActionReason?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseNextActionReason2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode4?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseCode42")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode5?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseCode52")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode6?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseCode62")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseStatus?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseStatus2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseCode?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseCode2_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseCode2?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseCode22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseCode3?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseCode32")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseNextActionType?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseNextActionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseNextActionReason?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseNextActionReason2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseCode4?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseCode42")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseCode5?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseCode52")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsDeleteResponseCode?), TypeInfoPropertyName = "NullableVideoProjectsDeleteResponseCode2_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsDeleteResponseCode2?), TypeInfoPropertyName = "NullableVideoProjectsDeleteResponseCode22")]
     internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -1029,6 +1029,33 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionGetDetailsResponseCode6?), TypeInfoPropertyName = "NullableFaceDetectionGetDetailsResponseCode62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseCode2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode2?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseCode22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode3?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseCode32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseNextActionType?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseNextActionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseNextActionReason?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseNextActionReason2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode4?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseCode42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode5?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseCode52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode6?), TypeInfoPropertyName = "NullableFaceDetectionDetectFacesResponseCode62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseItemStatus?), TypeInfoPropertyName = "NullableVideoProjectsListResponseItemStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseCode?), TypeInfoPropertyName = "NullableVideoProjectsListResponseCode2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseCode2?), TypeInfoPropertyName = "NullableVideoProjectsListResponseCode22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseCode3?), TypeInfoPropertyName = "NullableVideoProjectsListResponseCode32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseNextActionType?), TypeInfoPropertyName = "NullableVideoProjectsListResponseNextActionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseNextActionReason?), TypeInfoPropertyName = "NullableVideoProjectsListResponseNextActionReason2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseCode4?), TypeInfoPropertyName = "NullableVideoProjectsListResponseCode42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListResponseCode5?), TypeInfoPropertyName = "NullableVideoProjectsListResponseCode52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseStatus?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseCode?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseCode2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseCode2?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseCode22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseCode3?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseCode32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseNextActionType?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseNextActionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseNextActionReason?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseNextActionReason2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseCode4?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseCode42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsGetDetailsResponseCode5?), TypeInfoPropertyName = "NullableVideoProjectsGetDetailsResponseCode52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsDeleteResponseCode?), TypeInfoPropertyName = "NullableVideoProjectsDeleteResponseCode2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsDeleteResponseCode2?), TypeInfoPropertyName = "NullableVideoProjectsDeleteResponseCode22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsDeleteResponseCode3?), TypeInfoPropertyName = "NullableVideoProjectsDeleteResponseCode32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsDeleteResponseNextActionType?), TypeInfoPropertyName = "NullableVideoProjectsDeleteResponseNextActionType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsDeleteResponseNextActionReason?), TypeInfoPropertyName = "NullableVideoProjectsDeleteResponseNextActionReason2")]
@@ -1325,6 +1352,7 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::MagicHour.VoicesListResponseVoice>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::MagicHour.VideoAssetsGeneratePresignedUrlResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::MagicHour.FaceDetectionGetDetailsResponseFace>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::MagicHour.VideoProjectsListResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::MagicHour.VideoProjectsGetDetailsResponseDownload>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::MagicHour.ImageProjectsGetDetailsResponseDownload>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::MagicHour.AudioProjectsGetDetailsResponseDownload>))]
@@ -1615,6 +1643,10 @@ namespace MagicHour
 
                     || typeToConvert == typeof(global::MagicHour.SavedItemsListType?)
 
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListStatus)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListStatus?)
+
                     || typeToConvert == typeof(global::MagicHour.AccountGetResponseTier)
 
                     || typeToConvert == typeof(global::MagicHour.AccountGetResponseTier?)
@@ -1826,6 +1858,38 @@ namespace MagicHour
                     || typeToConvert == typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode6)
 
                     || typeToConvert == typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode6?)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseItemStatus)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseItemStatus?)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode?)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode2)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode2?)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode3)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode3?)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseNextActionType)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseNextActionType?)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseNextActionReason)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseNextActionReason?)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode4)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode4?)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode5)
+
+                    || typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode5?)
 
                     || typeToConvert == typeof(global::MagicHour.VideoProjectsGetDetailsResponseStatus)
 
@@ -3578,6 +3642,16 @@ namespace MagicHour
                     return new global::MagicHour.JsonConverters.SavedItemsListTypeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListStatus))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListStatus?))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListStatusNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::MagicHour.AccountGetResponseTier))
                 {
                     return new global::MagicHour.JsonConverters.AccountGetResponseTierJsonConverter();
@@ -4106,6 +4180,86 @@ namespace MagicHour
                 if (typeToConvert == typeof(global::MagicHour.FaceDetectionDetectFacesResponseCode6?))
                 {
                     return new global::MagicHour.JsonConverters.FaceDetectionDetectFacesResponseCode6NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseItemStatus))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseItemStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseItemStatus?))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseItemStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode?))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode2))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseCode2JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode2?))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseCode2NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode3))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseCode3JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode3?))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseCode3NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseNextActionType))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseNextActionTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseNextActionType?))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseNextActionTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseNextActionReason))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseNextActionReasonJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseNextActionReason?))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseNextActionReasonNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode4))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseCode4JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode4?))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseCode4NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode5))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseCode5JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.VideoProjectsListResponseCode5?))
+                {
+                    return new global::MagicHour.JsonConverters.VideoProjectsListResponseCode5NullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::MagicHour.VideoProjectsGetDetailsResponseStatus))

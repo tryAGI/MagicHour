@@ -10,7 +10,7 @@ namespace MagicHour
     public sealed partial class AiVoiceGeneratorCreateAudioRequestStyle
     {
         /// <summary>
-        /// Text used to generate speech. The character limit is 5000 characters.<br/>
+        /// Text used to generate speech. The character limit is 10000 characters.<br/>
         /// Example: Hello, how are you?
         /// </summary>
         /// <example>Hello, how are you?</example>
@@ -57,7 +57,7 @@ namespace MagicHour
         /// Initializes a new instance of the <see cref="AiVoiceGeneratorCreateAudioRequestStyle" /> class.
         /// </summary>
         /// <param name="prompt">
-        /// Text used to generate speech. The character limit is 5000 characters.<br/>
+        /// Text used to generate speech. The character limit is 10000 characters.<br/>
         /// Example: Hello, how are you?
         /// </param>
         /// <param name="voiceName">
