@@ -6,6 +6,7 @@ namespace MagicHour
     /// <summary>
     /// Determines the aspect ratio of the output video.<br/>
     /// * **`gemini-omni-1.2`**: Supports 16:9, 9:16.<br/>
+    /// * **`happywan`**: Supports 16:9, 9:16, 1:1.<br/>
     /// * **`kling-2.6`**: Supports 9:16, 16:9, 1:1.<br/>
     /// * **`kling-3.0`**: Supports 9:16, 16:9, 1:1.<br/>
     /// * **`kling-4.0`**: Supports 9:16, 16:9, 1:1.<br/>
@@ -29,7 +30,7 @@ namespace MagicHour
         /// </summary>
         x16_9,
         /// <summary>
-        /// Supports 9:16, 16:9, 1:1.
+        /// Supports 16:9, 9:16, 1:1.
         /// </summary>
         x1_1,
         /// <summary>

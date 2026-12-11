@@ -11,6 +11,7 @@ namespace MagicHour
         /// <summary>
         /// The prompt used for the video. Maximum length depends on the model that runs, in characters:<br/>
         /// * **`gemini-omni-1.2`**: 10000 characters.<br/>
+        /// * **`happywan`**: 10000 characters.<br/>
         /// * **`kling-2.6`**: 2500 characters.<br/>
         /// * **`kling-3.0`**: 2500 characters.<br/>
         /// * **`kling-4.0`**: 10000 characters.<br/>
@@ -45,6 +46,7 @@ namespace MagicHour
         /// <param name="prompt">
         /// The prompt used for the video. Maximum length depends on the model that runs, in characters:<br/>
         /// * **`gemini-omni-1.2`**: 10000 characters.<br/>
+        /// * **`happywan`**: 10000 characters.<br/>
         /// * **`kling-2.6`**: 2500 characters.<br/>
         /// * **`kling-3.0`**: 2500 characters.<br/>
         /// * **`kling-4.0`**: 10000 characters.<br/>

@@ -7,6 +7,7 @@ namespace MagicHour
     /// The AI model to use for video generation.<br/>
     /// * `default`: automatically selects a model based on subscription tier, resolution and duration.<br/>
     /// * `gemini-omni-1.2`: Best for precise clips up to 15s, references, and high-resolution output.<br/>
+    /// * `happywan`: Clips up to 45 seconds with native audio and end-frame control.<br/>
     /// * `kling-2.6`: Best for action, motion blur, and controlled camera moves.<br/>
     /// * `kling-3.0`: Best for cinematic stories, references, and optional audio.<br/>
     /// * `kling-4.0`: Create cinematic videos with image and video references and optional audio.<br/>
@@ -40,6 +41,10 @@ namespace MagicHour
         /// Best for precise clips up to 15s, references, and high-resolution output.
         /// </summary>
         GeminiOmni12,
+        /// <summary>
+        /// Clips up to 45 seconds with native audio and end-frame control.
+        /// </summary>
+        Happywan,
         /// <summary>
         ///
         /// </summary>
@@ -145,6 +150,7 @@ namespace MagicHour
                 ImageToVideoCreateVideoRequestModel.Default => "default",
                 ImageToVideoCreateVideoRequestModel.GeminiOmni11 => "gemini-omni-1.1",
                 ImageToVideoCreateVideoRequestModel.GeminiOmni12 => "gemini-omni-1.2",
+                ImageToVideoCreateVideoRequestModel.Happywan => "happywan",
                 ImageToVideoCreateVideoRequestModel.Kling16 => "kling-1.6",
                 ImageToVideoCreateVideoRequestModel.Kling25 => "kling-2.5",
                 ImageToVideoCreateVideoRequestModel.Kling25Audio => "kling-2.5-audio",
@@ -180,6 +186,7 @@ namespace MagicHour
                 "default" => ImageToVideoCreateVideoRequestModel.Default,
                 "gemini-omni-1.1" => ImageToVideoCreateVideoRequestModel.GeminiOmni11,
                 "gemini-omni-1.2" => ImageToVideoCreateVideoRequestModel.GeminiOmni12,
+                "happywan" => ImageToVideoCreateVideoRequestModel.Happywan,
                 "kling-1.6" => ImageToVideoCreateVideoRequestModel.Kling16,
                 "kling-2.5" => ImageToVideoCreateVideoRequestModel.Kling25,
                 "kling-2.5-audio" => ImageToVideoCreateVideoRequestModel.Kling25Audio,

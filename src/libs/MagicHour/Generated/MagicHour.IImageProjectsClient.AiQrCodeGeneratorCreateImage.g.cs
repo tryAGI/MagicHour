@@ -86,7 +86,7 @@ namespace MagicHour
         /// Example: My Qr Code image
         /// </param>
         /// <param name="content">
-        /// The content of the QR code.<br/>
+        /// The content of the QR code, up to 1273 UTF-8 bytes.<br/>
         /// Example: https://magichour.ai
         /// </param>
         /// <param name="style"></param>

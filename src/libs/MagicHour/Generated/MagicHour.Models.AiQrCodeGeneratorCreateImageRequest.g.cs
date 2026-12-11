@@ -18,7 +18,7 @@ namespace MagicHour
         public string? Name { get; set; }
 
         /// <summary>
-        /// The content of the QR code.<br/>
+        /// The content of the QR code, up to 1273 UTF-8 bytes.<br/>
         /// Example: https://magichour.ai
         /// </summary>
         /// <example>https://magichour.ai</example>
@@ -43,7 +43,7 @@ namespace MagicHour
         /// Initializes a new instance of the <see cref="AiQrCodeGeneratorCreateImageRequest" /> class.
         /// </summary>
         /// <param name="content">
-        /// The content of the QR code.<br/>
+        /// The content of the QR code, up to 1273 UTF-8 bytes.<br/>
         /// Example: https://magichour.ai
         /// </param>
         /// <param name="style"></param>

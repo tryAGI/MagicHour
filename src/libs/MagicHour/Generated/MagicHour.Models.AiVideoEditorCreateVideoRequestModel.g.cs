@@ -7,6 +7,7 @@ namespace MagicHour
     /// The AI model to use for video editing. Defaults to `ltx-2.5` on free tiers and `gemini-omni-1.2` on paid tiers.<br/>
     /// * `gemini-omni-1.2`: Best for precise clips up to 15s, references, and high-resolution output. Requires a paid tier.<br/>
     /// * `wan-3.0`: High-quality video with native audio, long clips, and end-frame control. Requires a paid tier.<br/>
+    /// * `happywan`: Clips up to 45 seconds with native audio and end-frame control. Requires a paid tier.<br/>
     /// * `ltx-2.5`: Fastest for general scenes, long clips, audio, and rapid iteration.<br/>
     /// * `kling-4.0`: Create cinematic videos with image and video references and optional audio. Requires a paid tier.<br/>
     /// Example: ltx-2.5
@@ -25,6 +26,10 @@ namespace MagicHour
         /// Best for precise clips up to 15s, references, and high-resolution output. Requires a paid tier.
         /// </summary>
         GeminiOmni12,
+        /// <summary>
+        /// Clips up to 45 seconds with native audio and end-frame control. Requires a paid tier.
+        /// </summary>
+        Happywan,
         /// <summary>
         /// Create cinematic videos with image and video references and optional audio. Requires a paid tier.
         /// </summary>
@@ -58,6 +63,7 @@ namespace MagicHour
                 AiVideoEditorCreateVideoRequestModel.GeminiOmni => "gemini-omni",
                 AiVideoEditorCreateVideoRequestModel.GeminiOmni11 => "gemini-omni-1.1",
                 AiVideoEditorCreateVideoRequestModel.GeminiOmni12 => "gemini-omni-1.2",
+                AiVideoEditorCreateVideoRequestModel.Happywan => "happywan",
                 AiVideoEditorCreateVideoRequestModel.Kling40 => "kling-4.0",
                 AiVideoEditorCreateVideoRequestModel.Ltx23 => "ltx-2.3",
                 AiVideoEditorCreateVideoRequestModel.Ltx25 => "ltx-2.5",
@@ -75,6 +81,7 @@ namespace MagicHour
                 "gemini-omni" => AiVideoEditorCreateVideoRequestModel.GeminiOmni,
                 "gemini-omni-1.1" => AiVideoEditorCreateVideoRequestModel.GeminiOmni11,
                 "gemini-omni-1.2" => AiVideoEditorCreateVideoRequestModel.GeminiOmni12,
+                "happywan" => AiVideoEditorCreateVideoRequestModel.Happywan,
                 "kling-4.0" => AiVideoEditorCreateVideoRequestModel.Kling40,
                 "ltx-2.3" => AiVideoEditorCreateVideoRequestModel.Ltx23,
                 "ltx-2.5" => AiVideoEditorCreateVideoRequestModel.Ltx25,

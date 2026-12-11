@@ -61,7 +61,7 @@ namespace MagicHour
         /// <exception cref="global::MagicHour.ApiException"></exception>
         /// <remarks>
         /// curl --request GET \<br/>
-        ///      --url https://api.magichour.ai/v1/video-projects/id \<br/>
+        ///      --url 'https://api.magichour.ai/v1/video-projects?status=complete&amp;limit=20' \<br/>
         ///      --header 'accept: application/json' \<br/>
         ///      --header "authorization: Bearer $MAGIC_HOUR_API_KEY"
         /// </remarks>
@@ -98,7 +98,7 @@ namespace MagicHour
         /// <exception cref="global::MagicHour.ApiException"></exception>
         /// <remarks>
         /// curl --request GET \<br/>
-        ///      --url https://api.magichour.ai/v1/video-projects/id \<br/>
+        ///      --url 'https://api.magichour.ai/v1/video-projects?status=complete&amp;limit=20' \<br/>
         ///      --header 'accept: application/json' \<br/>
         ///      --header "authorization: Bearer $MAGIC_HOUR_API_KEY"
         /// </remarks>
