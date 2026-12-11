@@ -62,7 +62,7 @@ namespace MagicHour
         /// <exception cref="global::MagicHour.ApiException"></exception>
         /// <remarks>
         /// curl --request GET \<br/>
-        ///      --url https://api.magichour.ai/v1/saved-items \<br/>
+        ///      --url 'https://api.magichour.ai/v1/saved-items?type=character&amp;limit=20' \<br/>
         ///      --header 'accept: application/json' \<br/>
         ///      --header "authorization: Bearer $MAGIC_HOUR_API_KEY"
         /// </remarks>
@@ -100,7 +100,7 @@ namespace MagicHour
         /// <exception cref="global::MagicHour.ApiException"></exception>
         /// <remarks>
         /// curl --request GET \<br/>
-        ///      --url https://api.magichour.ai/v1/saved-items \<br/>
+        ///      --url 'https://api.magichour.ai/v1/saved-items?type=character&amp;limit=20' \<br/>
         ///      --header 'accept: application/json' \<br/>
         ///      --header "authorization: Bearer $MAGIC_HOUR_API_KEY"
         /// </remarks>
