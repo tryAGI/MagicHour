@@ -43,6 +43,10 @@ namespace MagicHour
     ///   - Supported resolutions: 640px, 1k, 2k, 4k<br/>
     ///   - Available for tiers: creator, pro, business<br/>
     ///   - Max additional input images: 9<br/>
+    /// - `nano-banana-3` - from 50 credits/image<br/>
+    ///   - Supported resolutions: 640px, 1k, 2k, 4k<br/>
+    ///   - Available for tiers: creator, pro, business<br/>
+    ///   - Max additional input images: 9<br/>
     /// - `nano-banana-pro` - from 150 credits/image<br/>
     ///   - Supported resolutions: 1k, 2k, 4k<br/>
     ///   - Available for tiers: creator, pro, business<br/>
@@ -118,6 +122,10 @@ namespace MagicHour
         /// <summary>
         ///
         /// </summary>
+        NanoBanana3,
+        /// <summary>
+        ///
+        /// </summary>
         NanoBananaPro,
         /// <summary>
         ///
@@ -167,6 +175,7 @@ namespace MagicHour
                 AiImageEditorCreateImageRequestModel.NanoBanana2 => "nano-banana-2",
                 AiImageEditorCreateImageRequestModel.NanoBanana2Lite => "nano-banana-2-lite",
                 AiImageEditorCreateImageRequestModel.NanoBanana21 => "nano-banana-2.1",
+                AiImageEditorCreateImageRequestModel.NanoBanana3 => "nano-banana-3",
                 AiImageEditorCreateImageRequestModel.NanoBananaPro => "nano-banana-pro",
                 AiImageEditorCreateImageRequestModel.QwenEdit => "qwen-edit",
                 AiImageEditorCreateImageRequestModel.QwenImage21 => "qwen-image-2.1",
@@ -194,6 +203,7 @@ namespace MagicHour
                 "nano-banana-2" => AiImageEditorCreateImageRequestModel.NanoBanana2,
                 "nano-banana-2-lite" => AiImageEditorCreateImageRequestModel.NanoBanana2Lite,
                 "nano-banana-2.1" => AiImageEditorCreateImageRequestModel.NanoBanana21,
+                "nano-banana-3" => AiImageEditorCreateImageRequestModel.NanoBanana3,
                 "nano-banana-pro" => AiImageEditorCreateImageRequestModel.NanoBananaPro,
                 "qwen-edit" => AiImageEditorCreateImageRequestModel.QwenEdit,
                 "qwen-image-2.1" => AiImageEditorCreateImageRequestModel.QwenImage21,

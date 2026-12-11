@@ -74,7 +74,7 @@ namespace MagicHour
         /// <exception cref="global::MagicHour.ApiException"></exception>
         /// <remarks>
         /// curl --request GET \<br/>
-        ///      --url https://api.magichour.ai/v1/estimate/image \<br/>
+        ///      --url 'https://api.magichour.ai/v1/estimate/image?tool=ai-image-editor&amp;model=nano-banana-2.1&amp;resolution=2k&amp;image_count=4' \<br/>
         ///      --header 'accept: application/json' \<br/>
         ///      --header "authorization: Bearer $MAGIC_HOUR_API_KEY"
         /// </remarks>
@@ -124,7 +124,7 @@ namespace MagicHour
         /// <exception cref="global::MagicHour.ApiException"></exception>
         /// <remarks>
         /// curl --request GET \<br/>
-        ///      --url https://api.magichour.ai/v1/estimate/image \<br/>
+        ///      --url 'https://api.magichour.ai/v1/estimate/image?tool=ai-image-editor&amp;model=nano-banana-2.1&amp;resolution=2k&amp;image_count=4' \<br/>
         ///      --header 'accept: application/json' \<br/>
         ///      --header "authorization: Bearer $MAGIC_HOUR_API_KEY"
         /// </remarks>

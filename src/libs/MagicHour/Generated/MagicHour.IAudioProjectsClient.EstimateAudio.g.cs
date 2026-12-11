@@ -20,7 +20,7 @@ namespace MagicHour
         /// <exception cref="global::MagicHour.ApiException"></exception>
         /// <remarks>
         /// curl --request GET \<br/>
-        ///      --url https://api.magichour.ai/v1/estimate/audio \<br/>
+        ///      --url 'https://api.magichour.ai/v1/estimate/audio?tool=ai-voice-generator&amp;character_count=120' \<br/>
         ///      --header 'accept: application/json' \<br/>
         ///      --header "authorization: Bearer $MAGIC_HOUR_API_KEY"
         /// </remarks>
@@ -46,7 +46,7 @@ namespace MagicHour
         /// <exception cref="global::MagicHour.ApiException"></exception>
         /// <remarks>
         /// curl --request GET \<br/>
-        ///      --url https://api.magichour.ai/v1/estimate/audio \<br/>
+        ///      --url 'https://api.magichour.ai/v1/estimate/audio?tool=ai-voice-generator&amp;character_count=120' \<br/>
         ///      --header 'accept: application/json' \<br/>
         ///      --header "authorization: Bearer $MAGIC_HOUR_API_KEY"
         /// </remarks>

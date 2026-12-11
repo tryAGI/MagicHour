@@ -66,6 +66,10 @@ namespace MagicHour
         ///   - Supported resolutions: 640px, 1k, 2k, 4k<br/>
         ///   - Available for tiers: creator, pro, business<br/>
         ///   - Max additional input images: 9<br/>
+        /// - `nano-banana-3` - from 50 credits/image<br/>
+        ///   - Supported resolutions: 640px, 1k, 2k, 4k<br/>
+        ///   - Available for tiers: creator, pro, business<br/>
+        ///   - Max additional input images: 9<br/>
         /// - `nano-banana-pro` - from 150 credits/image<br/>
         ///   - Supported resolutions: 1k, 2k, 4k<br/>
         ///   - Available for tiers: creator, pro, business<br/>
@@ -217,6 +221,10 @@ namespace MagicHour
         ///   - Available for tiers: creator, pro, business<br/>
         ///   - Max additional input images: 9<br/>
         /// - `nano-banana-2.1` - from 50 credits/image<br/>
+        ///   - Supported resolutions: 640px, 1k, 2k, 4k<br/>
+        ///   - Available for tiers: creator, pro, business<br/>
+        ///   - Max additional input images: 9<br/>
+        /// - `nano-banana-3` - from 50 credits/image<br/>
         ///   - Supported resolutions: 640px, 1k, 2k, 4k<br/>
         ///   - Available for tiers: creator, pro, business<br/>
         ///   - Max additional input images: 9<br/>
