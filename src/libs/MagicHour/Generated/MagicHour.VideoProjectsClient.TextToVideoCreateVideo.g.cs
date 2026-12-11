@@ -737,6 +737,7 @@ namespace MagicHour
         /// <param name="endSeconds">
         /// The total duration of the output video in seconds. Supported durations depend on the chosen model:<br/>
         /// * **`gemini-omni-1.2`**: any integer from 3 to 15<br/>
+        /// * **`happywan`**: any integer from 2 to 45<br/>
         /// * **`kling-2.6`**: 5, 10<br/>
         /// * **`kling-3.0`**: any integer from 3 to 15<br/>
         /// * **`kling-4.0`**: any integer from 3 to 30<br/>
@@ -756,6 +757,7 @@ namespace MagicHour
         /// <param name="aspectRatio">
         /// Determines the aspect ratio of the output video.<br/>
         /// * **`gemini-omni-1.2`**: Supports 16:9, 9:16.<br/>
+        /// * **`happywan`**: Supports 16:9, 9:16, 1:1.<br/>
         /// * **`kling-2.6`**: Supports 9:16, 16:9, 1:1.<br/>
         /// * **`kling-3.0`**: Supports 9:16, 16:9, 1:1.<br/>
         /// * **`kling-4.0`**: Supports 9:16, 16:9, 1:1.<br/>
@@ -776,6 +778,7 @@ namespace MagicHour
         /// Controls the output video resolution. With no resolution or legacy quality override, Free requests use `480p` when `model` is omitted or set to `default`. Other requests default to `720p`.<br/>
         /// When you choose a specific model on Free, pass `480p` explicitly for a model that supports it.<br/>
         /// * **`gemini-omni-1.2`**: Supports 360p, 720p, 1080p, 4k.<br/>
+        /// * **`happywan`**: Supports 480p, 720p, 1080p.<br/>
         /// * **`kling-2.6`**: Supports 720p, 1080p.<br/>
         /// * **`kling-3.0`**: Supports 720p, 1080p, 4k.<br/>
         /// * **`kling-4.0`**: Supports 720p, 1080p.<br/>
@@ -796,6 +799,7 @@ namespace MagicHour
         /// The AI model to use for video generation.<br/>
         /// * `default`: automatically selects a model based on subscription tier, resolution and duration.<br/>
         /// * `gemini-omni-1.2`: Best for precise clips up to 15s, references, and high-resolution output.<br/>
+        /// * `happywan`: Clips up to 45 seconds with native audio and end-frame control.<br/>
         /// * `kling-2.6`: Best for action, motion blur, and controlled camera moves.<br/>
         /// * `kling-3.0`: Best for cinematic stories, references, and optional audio.<br/>
         /// * `kling-4.0`: Create cinematic videos with image and video references and optional audio.<br/>
@@ -819,6 +823,7 @@ namespace MagicHour
         /// Whether to include audio in the video. Defaults to `false` if not specified.<br/>
         /// Audio support varies by model:<br/>
         /// * **`gemini-omni-1.2`**: Toggle-able: no additional credits for audio<br/>
+        /// * **`happywan`**: Toggle-able: no additional credits for audio<br/>
         /// * **`kling-2.6`**: Not supported<br/>
         /// * **`kling-3.0`**: Toggle-able: audio adds extra credits when enabled<br/>
         /// * **`kling-4.0`**: Toggle-able: no additional credits for audio<br/>
@@ -841,6 +846,7 @@ namespace MagicHour
         /// Reference media for video generation.<br/>
         /// Supported models and reference media:<br/>
         /// * **`gemini-omni-1.2`**: Supports images, videos. Up to 10 references.<br/>
+        /// * **`happywan`**: Supports images, audio. Up to 10 references.<br/>
         /// * **`kling-3.0`**: Supports images, videos. Up to 10 references.<br/>
         /// * **`kling-4.0`**: Supports images, videos. Up to 10 references.<br/>
         /// * **`minimax-h3`**: Supports images, videos, audio. Up to 10 references. Video references must be 2–15 seconds each and 15 seconds combined, and are used in full. Audio references must be 2–15 seconds each and are used in full.<br/>

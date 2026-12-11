@@ -7,6 +7,7 @@ namespace MagicHour
     /// Controls the output video resolution. With no resolution or legacy quality override, Free requests use `480p` when `model` is omitted or set to `default`. Other requests default to `720p`.<br/>
     /// When you choose a specific model on Free, pass `480p` explicitly for a model that supports it.<br/>
     /// * **`gemini-omni-1.2`**: Supports 360p, 720p, 1080p, 4k.<br/>
+    /// * **`happywan`**: Supports 480p, 720p, 1080p.<br/>
     /// * **`kling-2.6`**: Supports 720p, 1080p.<br/>
     /// * **`kling-3.0`**: Supports 720p, 1080p, 4k.<br/>
     /// * **`kling-4.0`**: Supports 720p, 1080p.<br/>
