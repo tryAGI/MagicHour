@@ -36,6 +36,14 @@ namespace MagicHour
         public string? Name { get; set; }
 
         /// <summary>
+        /// Pass this path in the Image Editor's `assets.image_file_paths`. Collages are saved references. For a single image, include the saved item's @name in the prompt to use it as a reference, or omit the mention to edit it as a photo.<br/>
+        /// Example: saved-items/user-id/item-id/collage-3c1b71cc-4a48-44f9-9230-a2870083ea12.jpg
+        /// </summary>
+        /// <example>saved-items/user-id/item-id/collage-3c1b71cc-4a48-44f9-9230-a2870083ea12.jpg</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("file_path")]
+        public string? FilePath { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("assets")]
@@ -64,6 +72,10 @@ namespace MagicHour
         /// User-provided name of the saved item.<br/>
         /// Example: Alex
         /// </param>
+        /// <param name="filePath">
+        /// Pass this path in the Image Editor's `assets.image_file_paths`. Collages are saved references. For a single image, include the saved item's @name in the prompt to use it as a reference, or omit the mention to edit it as a photo.<br/>
+        /// Example: saved-items/user-id/item-id/collage-3c1b71cc-4a48-44f9-9230-a2870083ea12.jpg
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -71,11 +83,13 @@ namespace MagicHour
             string id,
             global::MagicHour.SavedItemsListResponseItemType type,
             global::System.Collections.Generic.IList<global::MagicHour.SavedItemsListResponseItemAsset> assets,
-            string? name)
+            string? name,
+            string? filePath)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.Type = type;
             this.Name = name;
+            this.FilePath = filePath;
             this.Assets = assets ?? throw new global::System.ArgumentNullException(nameof(assets));
         }
 
