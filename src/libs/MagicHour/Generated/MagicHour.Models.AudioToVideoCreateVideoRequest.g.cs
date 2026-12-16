@@ -10,10 +10,10 @@ namespace MagicHour
     {
         /// <summary>
         /// Give your video a custom name for easy identification.<br/>
-        /// Default Value: Audio To Video - dateTime<br/>
-        /// Example: My Audio To Video video
+        /// Default Value: Audio to Video - dateTime<br/>
+        /// Example: My Audio to Video video
         /// </summary>
-        /// <example>My Audio To Video video</example>
+        /// <example>My Audio to Video video</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("name")]
         public string? Name { get; set; }
 
@@ -75,8 +75,8 @@ namespace MagicHour
         /// </param>
         /// <param name="name">
         /// Give your video a custom name for easy identification.<br/>
-        /// Default Value: Audio To Video - dateTime<br/>
-        /// Example: My Audio To Video video
+        /// Default Value: Audio to Video - dateTime<br/>
+        /// Example: My Audio to Video video
         /// </param>
         /// <param name="startSeconds">
         /// Start time of your clip (seconds). Must be ≥ 0.<br/>

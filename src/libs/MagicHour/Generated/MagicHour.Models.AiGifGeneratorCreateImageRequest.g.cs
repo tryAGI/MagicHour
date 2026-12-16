@@ -10,10 +10,10 @@ namespace MagicHour
     {
         /// <summary>
         /// Give your gif a custom name for easy identification.<br/>
-        /// Default Value: Ai Gif - dateTime<br/>
-        /// Example: My Ai Gif gif
+        /// Default Value: AI GIF - dateTime<br/>
+        /// Example: My AI GIF gif
         /// </summary>
-        /// <example>My Ai Gif gif</example>
+        /// <example>My AI GIF gif</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("name")]
         public string? Name { get; set; }
 
@@ -46,8 +46,8 @@ namespace MagicHour
         /// <param name="style"></param>
         /// <param name="name">
         /// Give your gif a custom name for easy identification.<br/>
-        /// Default Value: Ai Gif - dateTime<br/>
-        /// Example: My Ai Gif gif
+        /// Default Value: AI GIF - dateTime<br/>
+        /// Example: My AI GIF gif
         /// </param>
         /// <param name="outputFormat">
         /// The output file format for the generated animation.<br/>

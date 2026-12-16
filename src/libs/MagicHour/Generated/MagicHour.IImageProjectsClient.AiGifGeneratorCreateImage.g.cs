@@ -82,8 +82,8 @@ namespace MagicHour
         /// </param>
         /// <param name="name">
         /// Give your gif a custom name for easy identification.<br/>
-        /// Default Value: Ai Gif - dateTime<br/>
-        /// Example: My Ai Gif gif
+        /// Default Value: AI GIF - dateTime<br/>
+        /// Example: My AI GIF gif
         /// </param>
         /// <param name="style"></param>
         /// <param name="outputFormat">

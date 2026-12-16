@@ -10,10 +10,10 @@ namespace MagicHour
     {
         /// <summary>
         /// Give your video a custom name for easy identification.<br/>
-        /// Default Value: Video To Video - dateTime<br/>
-        /// Example: My Video To Video video
+        /// Default Value: Video to Video - dateTime<br/>
+        /// Example: My Video to Video video
         /// </summary>
-        /// <example>My Video To Video video</example>
+        /// <example>My Video to Video video</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("name")]
         public string? Name { get; set; }
 
@@ -112,8 +112,8 @@ namespace MagicHour
         /// </param>
         /// <param name="name">
         /// Give your video a custom name for easy identification.<br/>
-        /// Default Value: Video To Video - dateTime<br/>
-        /// Example: My Video To Video video
+        /// Default Value: Video to Video - dateTime<br/>
+        /// Example: My Video to Video video
         /// </param>
         /// <param name="height">
         /// Source video height in integer pixels. Required and positive for v3; ignored for v1/v2.<br/>

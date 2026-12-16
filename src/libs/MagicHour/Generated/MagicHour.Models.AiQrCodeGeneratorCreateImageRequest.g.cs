@@ -10,10 +10,10 @@ namespace MagicHour
     {
         /// <summary>
         /// Give your image a custom name for easy identification.<br/>
-        /// Default Value: Qr Code - dateTime<br/>
-        /// Example: My Qr Code image
+        /// Default Value: QR Code - dateTime<br/>
+        /// Example: My QR Code image
         /// </summary>
-        /// <example>My Qr Code image</example>
+        /// <example>My QR Code image</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("name")]
         public string? Name { get; set; }
 
@@ -49,8 +49,8 @@ namespace MagicHour
         /// <param name="style"></param>
         /// <param name="name">
         /// Give your image a custom name for easy identification.<br/>
-        /// Default Value: Qr Code - dateTime<br/>
-        /// Example: My Qr Code image
+        /// Default Value: QR Code - dateTime<br/>
+        /// Example: My QR Code image
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

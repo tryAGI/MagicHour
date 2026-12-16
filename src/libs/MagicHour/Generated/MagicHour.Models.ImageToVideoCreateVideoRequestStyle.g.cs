@@ -15,6 +15,7 @@ namespace MagicHour
         /// * **`kling-2.6`**: 2500 characters.<br/>
         /// * **`kling-3.0`**: 2500 characters.<br/>
         /// * **`kling-4.0`**: 10000 characters.<br/>
+        /// * **`kling-4.5-preview`**: 16000 characters.<br/>
         /// * **`ltx-2.5`**: 10000 characters.<br/>
         /// * **`minimax-h3`**: 20000 characters.<br/>
         /// * **`seedance-1.5`**: 10000 characters.<br/>
@@ -49,6 +50,7 @@ namespace MagicHour
         /// * **`kling-2.6`**: 2500 characters.<br/>
         /// * **`kling-3.0`**: 2500 characters.<br/>
         /// * **`kling-4.0`**: 10000 characters.<br/>
+        /// * **`kling-4.5-preview`**: 16000 characters.<br/>
         /// * **`ltx-2.5`**: 10000 characters.<br/>
         /// * **`minimax-h3`**: 20000 characters.<br/>
         /// * **`seedance-1.5`**: 10000 characters.<br/>

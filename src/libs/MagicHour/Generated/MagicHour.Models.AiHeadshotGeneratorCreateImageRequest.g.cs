@@ -10,10 +10,10 @@ namespace MagicHour
     {
         /// <summary>
         /// Give your image a custom name for easy identification.<br/>
-        /// Default Value: Ai Headshot - dateTime<br/>
-        /// Example: My Ai Headshot image
+        /// Default Value: AI Headshot - dateTime<br/>
+        /// Example: My AI Headshot image
         /// </summary>
-        /// <example>My Ai Headshot image</example>
+        /// <example>My AI Headshot image</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("name")]
         public string? Name { get; set; }
 
@@ -44,8 +44,8 @@ namespace MagicHour
         /// </param>
         /// <param name="name">
         /// Give your image a custom name for easy identification.<br/>
-        /// Default Value: Ai Headshot - dateTime<br/>
-        /// Example: My Ai Headshot image
+        /// Default Value: AI Headshot - dateTime<br/>
+        /// Example: My AI Headshot image
         /// </param>
         /// <param name="style"></param>
 #if NET7_0_OR_GREATER

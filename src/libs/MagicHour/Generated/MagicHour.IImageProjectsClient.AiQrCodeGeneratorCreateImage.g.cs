@@ -82,8 +82,8 @@ namespace MagicHour
         /// </param>
         /// <param name="name">
         /// Give your image a custom name for easy identification.<br/>
-        /// Default Value: Qr Code - dateTime<br/>
-        /// Example: My Qr Code image
+        /// Default Value: QR Code - dateTime<br/>
+        /// Example: My QR Code image
         /// </param>
         /// <param name="content">
         /// The content of the QR code, up to 1273 UTF-8 bytes.<br/>
