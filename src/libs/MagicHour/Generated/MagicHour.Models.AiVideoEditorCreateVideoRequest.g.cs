@@ -27,7 +27,7 @@ namespace MagicHour
         public float? StartSeconds { get; set; }
 
         /// <summary>
-        /// End time of your clip in seconds. Must be greater than `start_seconds`. Allowed duration depends on model: `gemini-omni-1.2`: 3-15s, `wan-3.0`: 2-15s, `happywan`: 2-15s, `ltx-2.5`: 0.5-60s (30s at 1080p), `kling-4.0`: 3-30s.<br/>
+        /// End time of your clip in seconds. Must be greater than `start_seconds`. Allowed duration depends on model: `gemini-omni-1.2`: 3-15s, `wan-3.0`: 2-15s, `happywan`: 2-44s, `ltx-2.5`: 0.5-60s (30s at 1080p), `kling-4.0`: 3-30s.<br/>
         /// Example: 5
         /// </summary>
         /// <example>5</example>
@@ -89,7 +89,7 @@ namespace MagicHour
         /// Initializes a new instance of the <see cref="AiVideoEditorCreateVideoRequest" /> class.
         /// </summary>
         /// <param name="endSeconds">
-        /// End time of your clip in seconds. Must be greater than `start_seconds`. Allowed duration depends on model: `gemini-omni-1.2`: 3-15s, `wan-3.0`: 2-15s, `happywan`: 2-15s, `ltx-2.5`: 0.5-60s (30s at 1080p), `kling-4.0`: 3-30s.<br/>
+        /// End time of your clip in seconds. Must be greater than `start_seconds`. Allowed duration depends on model: `gemini-omni-1.2`: 3-15s, `wan-3.0`: 2-15s, `happywan`: 2-44s, `ltx-2.5`: 0.5-60s (30s at 1080p), `kling-4.0`: 3-30s.<br/>
         /// Example: 5
         /// </param>
         /// <param name="style"></param>
