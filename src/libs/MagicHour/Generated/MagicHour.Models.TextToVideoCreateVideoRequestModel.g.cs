@@ -11,6 +11,7 @@ namespace MagicHour
     /// * `kling-2.6`: Best for action, motion blur, and controlled camera moves.<br/>
     /// * `kling-3.0`: Best for cinematic stories, references, and optional audio.<br/>
     /// * `kling-4.0`: Create cinematic videos with image and video references and optional audio.<br/>
+    /// * `kling-4.5-preview`: Create videos up to 45 seconds with native dialogue, music, and sound effects.<br/>
     /// * `ltx-2.5`: Fastest for general scenes, long clips, audio, and rapid iteration.<br/>
     /// * `minimax-h3`: Great for reference-driven clips with native audio and longer durations.<br/>
     /// * `seedance-1.5`: Best for smooth, consistent motion with an end frame.<br/>
@@ -69,6 +70,10 @@ namespace MagicHour
         /// Create cinematic videos with image and video references and optional audio.
         /// </summary>
         Kling40,
+        /// <summary>
+        /// Create videos up to 45 seconds with native dialogue, music, and sound effects.
+        /// </summary>
+        Kling45Preview,
         /// <summary>
         /// Fastest for general scenes, long clips, audio, and rapid iteration.
         /// </summary>
@@ -157,6 +162,7 @@ namespace MagicHour
                 TextToVideoCreateVideoRequestModel.Kling26 => "kling-2.6",
                 TextToVideoCreateVideoRequestModel.Kling30 => "kling-3.0",
                 TextToVideoCreateVideoRequestModel.Kling40 => "kling-4.0",
+                TextToVideoCreateVideoRequestModel.Kling45Preview => "kling-4.5-preview",
                 TextToVideoCreateVideoRequestModel.Ltx2 => "ltx-2",
                 TextToVideoCreateVideoRequestModel.Ltx23 => "ltx-2.3",
                 TextToVideoCreateVideoRequestModel.Ltx25 => "ltx-2.5",
@@ -193,6 +199,7 @@ namespace MagicHour
                 "kling-2.6" => TextToVideoCreateVideoRequestModel.Kling26,
                 "kling-3.0" => TextToVideoCreateVideoRequestModel.Kling30,
                 "kling-4.0" => TextToVideoCreateVideoRequestModel.Kling40,
+                "kling-4.5-preview" => TextToVideoCreateVideoRequestModel.Kling45Preview,
                 "ltx-2" => TextToVideoCreateVideoRequestModel.Ltx2,
                 "ltx-2.3" => TextToVideoCreateVideoRequestModel.Ltx23,
                 "ltx-2.5" => TextToVideoCreateVideoRequestModel.Ltx25,

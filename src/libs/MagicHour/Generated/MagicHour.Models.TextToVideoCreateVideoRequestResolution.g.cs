@@ -11,6 +11,7 @@ namespace MagicHour
     /// * **`kling-2.6`**: Supports 720p, 1080p.<br/>
     /// * **`kling-3.0`**: Supports 720p, 1080p, 4k.<br/>
     /// * **`kling-4.0`**: Supports 720p, 1080p.<br/>
+    /// * **`kling-4.5-preview`**: Supports 480p, 1080p.<br/>
     /// * **`ltx-2.5`**: Supports 480p, 720p, 1080p.<br/>
     /// * **`minimax-h3`**: Supports 480p, 720p, 1080p.<br/>
     /// * **`seedance-1.5`**: Supports 480p, 720p, 1080p.<br/>

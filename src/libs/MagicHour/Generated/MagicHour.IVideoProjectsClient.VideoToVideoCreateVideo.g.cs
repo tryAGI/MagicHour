@@ -7,7 +7,7 @@ namespace MagicHour
         /// <summary>
         /// Video-to-Video<br/>
         /// **What this API does**<br/>
-        /// Create the same Video To Video you can make in the browser, but programmatically, so you can automate it, run it at scale, or connect it to your own app or workflow.<br/>
+        /// Create the same Video to Video you can make in the browser, but programmatically, so you can automate it, run it at scale, or connect it to your own app or workflow.<br/>
         ///     <br/>
         /// **Good for**<br/>
         /// - Automation and batch processing  <br/>
@@ -75,7 +75,7 @@ namespace MagicHour
         /// <summary>
         /// Video-to-Video<br/>
         /// **What this API does**<br/>
-        /// Create the same Video To Video you can make in the browser, but programmatically, so you can automate it, run it at scale, or connect it to your own app or workflow.<br/>
+        /// Create the same Video to Video you can make in the browser, but programmatically, so you can automate it, run it at scale, or connect it to your own app or workflow.<br/>
         ///     <br/>
         /// **Good for**<br/>
         /// - Automation and batch processing  <br/>
@@ -143,7 +143,7 @@ namespace MagicHour
         /// <summary>
         /// Video-to-Video<br/>
         /// **What this API does**<br/>
-        /// Create the same Video To Video you can make in the browser, but programmatically, so you can automate it, run it at scale, or connect it to your own app or workflow.<br/>
+        /// Create the same Video to Video you can make in the browser, but programmatically, so you can automate it, run it at scale, or connect it to your own app or workflow.<br/>
         ///     <br/>
         /// **Good for**<br/>
         /// - Automation and batch processing  <br/>
@@ -171,8 +171,8 @@ namespace MagicHour
         /// </param>
         /// <param name="name">
         /// Give your video a custom name for easy identification.<br/>
-        /// Default Value: Video To Video - dateTime<br/>
-        /// Example: My Video To Video video
+        /// Default Value: Video to Video - dateTime<br/>
+        /// Example: My Video to Video video
         /// </param>
         /// <param name="startSeconds">
         /// Start time of your clip (seconds). Must be ≥ 0.<br/>

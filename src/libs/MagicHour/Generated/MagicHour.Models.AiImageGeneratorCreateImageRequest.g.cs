@@ -10,10 +10,10 @@ namespace MagicHour
     {
         /// <summary>
         /// Give your image a custom name for easy identification.<br/>
-        /// Default Value: Ai Image - dateTime<br/>
-        /// Example: My Ai Image image
+        /// Default Value: AI Image - dateTime<br/>
+        /// Example: My AI Image image
         /// </summary>
-        /// <example>My Ai Image image</example>
+        /// <example>My AI Image image</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("name")]
         public string? Name { get; set; }
 
@@ -181,8 +181,8 @@ namespace MagicHour
         /// </param>
         /// <param name="name">
         /// Give your image a custom name for easy identification.<br/>
-        /// Default Value: Ai Image - dateTime<br/>
-        /// Example: My Ai Image image
+        /// Default Value: AI Image - dateTime<br/>
+        /// Example: My AI Image image
         /// </param>
         /// <param name="model">
         /// The AI model to use for image generation. Each model has different capabilities and costs.<br/>
