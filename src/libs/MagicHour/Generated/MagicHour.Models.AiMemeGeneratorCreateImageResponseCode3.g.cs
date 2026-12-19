@@ -5,14 +5,14 @@ namespace MagicHour
 {
     /// <summary>
     /// Machine-readable error code.<br/>
-    /// - `insufficient_credits`: Purchase credits before retrying.<br/>
+    /// - `insufficient_credits`: Follow `next_action` when present. The billing link in `message` opens the Developer Hub.<br/>
     /// - `subscription_required`: Start a subscription before retrying.<br/>
     /// - `plan_upgrade_required`: Upgrade the subscription plan before retrying.
     /// </summary>
     public enum AiMemeGeneratorCreateImageResponseCode3
     {
         /// <summary>
-        /// Purchase credits before retrying.
+        /// Follow `next_action` when present. The billing link in `message` opens the Developer Hub.
         /// </summary>
         InsufficientCredits,
         /// <summary>
