@@ -45,7 +45,7 @@ namespace MagicHour
 
         /// <summary>
         /// Face Swap Photo<br/>
-        /// Create a face swap photo. Each photo costs 10 credits. The height/width of the output image depends on your subscription. Please refer to our [pricing](https://magichour.ai/pricing) page for more details
+        /// Create a face swap photo. Photos start at 10 credits. Cost depends on the selected resolution.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -91,7 +91,7 @@ namespace MagicHour
         }
         /// <summary>
         /// Face Swap Photo<br/>
-        /// Create a face swap photo. Each photo costs 10 credits. The height/width of the output image depends on your subscription. Please refer to our [pricing](https://magichour.ai/pricing) page for more details
+        /// Create a face swap photo. Photos start at 10 credits. Cost depends on the selected resolution.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -712,7 +712,7 @@ namespace MagicHour
         }
         /// <summary>
         /// Face Swap Photo<br/>
-        /// Create a face swap photo. Each photo costs 10 credits. The height/width of the output image depends on your subscription. Please refer to our [pricing](https://magichour.ai/pricing) page for more details
+        /// Create a face swap photo. Photos start at 10 credits. Cost depends on the selected resolution.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -722,6 +722,10 @@ namespace MagicHour
         /// Give your image a custom name for easy identification.<br/>
         /// Default Value: Face Swap - dateTime<br/>
         /// Example: My Face Swap image
+        /// </param>
+        /// <param name="resolution">
+        /// 1k and higher require a paid account. Omit this field to keep the default resolution limit and flat rate.<br/>
+        /// Example: 1k
         /// </param>
         /// <param name="assets">
         /// Provide the assets for face swap photo<br/>
@@ -734,12 +738,14 @@ namespace MagicHour
             global::MagicHour.FaceSwapPhotoCreateImageRequestAssets assets,
             string? idempotencyKey = default,
             string? name = default,
+            global::MagicHour.FaceSwapPhotoCreateImageRequestResolution? resolution = default,
             global::MagicHour.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
             var __request = new global::MagicHour.FaceSwapPhotoCreateImageRequest
             {
                 Name = name,
+                Resolution = resolution,
                 Assets = assets,
             };
 

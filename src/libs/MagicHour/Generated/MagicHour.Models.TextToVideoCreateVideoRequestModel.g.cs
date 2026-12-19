@@ -5,7 +5,7 @@ namespace MagicHour
 {
     /// <summary>
     /// The AI model to use for video generation.<br/>
-    /// * `default`: automatically selects a model based on subscription tier, resolution and duration.<br/>
+    /// * `default`: selects a model based on your account's model access, resolution, and duration. A qualifying credit pack purchase or a successful Auto Reload gives a Free account Creator-level model access.<br/>
     /// * `gemini-omni-1.2`: Best for precise clips up to 15s, references, and high-resolution output.<br/>
     /// * `happywan`: Clips up to 45 seconds with native audio and end-frame control.<br/>
     /// * `kling-2.6`: Best for action, motion blur, and controlled camera moves.<br/>
@@ -31,7 +31,7 @@ namespace MagicHour
     public enum TextToVideoCreateVideoRequestModel
     {
         /// <summary>
-        /// automatically selects a model based on subscription tier, resolution and duration.
+        /// selects a model based on your account's model access, resolution, and duration. A qualifying credit pack purchase or a successful Auto Reload gives a Free account Creator-level model access.
         /// </summary>
         Default,
         /// <summary>

@@ -99,6 +99,11 @@ namespace MagicHour
         /// Default Value: Face Swap - dateTime<br/>
         /// Example: My Face Swap video
         /// </param>
+        /// <param name="resolution">
+        /// Defaults to 480p. 720p and higher require a paid account. Each started second is billed at the selected resolution. The source video limits output resolution.<br/>
+        /// Default Value: 480p<br/>
+        /// Example: 480p
+        /// </param>
         /// <param name="startSeconds">
         /// Start time of your clip (seconds). Must be ≥ 0.<br/>
         /// Example: 0
@@ -124,6 +129,7 @@ namespace MagicHour
             global::MagicHour.FaceSwapCreateVideoRequestAssets assets,
             string? idempotencyKey = default,
             string? name = default,
+            global::MagicHour.FaceSwapCreateVideoRequestResolution? resolution = default,
             global::MagicHour.FaceSwapCreateVideoRequestStyle? style = default,
             global::MagicHour.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);

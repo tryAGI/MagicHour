@@ -20,10 +20,9 @@ namespace MagicHour
         public required global::MagicHour.AnimationCreateVideoRequestAssetsAudioSource AudioSource { get; set; }
 
         /// <summary>
-        /// The path of the input audio. This field is required if `audio_source` is `file`. This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// The path of the input audio. This field is required if `audio_source` is `file`. Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/1234.mp3
         /// </summary>
         /// <example>api-assets/id/1234.mp3</example>
@@ -37,10 +36,9 @@ namespace MagicHour
         public string? YoutubeUrl { get; set; }
 
         /// <summary>
-        /// An initial image to use a the first frame of the video. This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// An initial image to use a the first frame of the video. Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/1234.png
         /// </summary>
         /// <example>api-assets/id/1234.png</example>
@@ -61,20 +59,18 @@ namespace MagicHour
         /// Example: file
         /// </param>
         /// <param name="audioFilePath">
-        /// The path of the input audio. This field is required if `audio_source` is `file`. This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// The path of the input audio. This field is required if `audio_source` is `file`. Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/1234.mp3
         /// </param>
         /// <param name="youtubeUrl">
         /// Using a youtube video as the input source. This field is required if `audio_source` is `youtube`
         /// </param>
         /// <param name="imageFilePath">
-        /// An initial image to use a the first frame of the video. This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// An initial image to use a the first frame of the video. Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/1234.png
         /// </param>
 #if NET7_0_OR_GREATER

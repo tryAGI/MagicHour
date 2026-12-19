@@ -46,7 +46,7 @@ namespace MagicHour
         public required global::MagicHour.AiVideoTranslatorCreateVideoRequestTargetLanguage TargetLanguage { get; set; }
 
         /// <summary>
-        /// Output video resolution. Defaults to 480p. 720p and 1080p require a paid plan.<br/>
+        /// Output video resolution. Defaults to 480p. 720p and 1080p require a paid account.<br/>
         /// Example: 480p
         /// </summary>
         /// <example>480p</example>
@@ -92,7 +92,7 @@ namespace MagicHour
         /// Example: 0
         /// </param>
         /// <param name="resolution">
-        /// Output video resolution. Defaults to 480p. 720p and 1080p require a paid plan.<br/>
+        /// Output video resolution. Defaults to 480p. 720p and 1080p require a paid account.<br/>
         /// Example: 480p
         /// </param>
 #if NET7_0_OR_GREATER
