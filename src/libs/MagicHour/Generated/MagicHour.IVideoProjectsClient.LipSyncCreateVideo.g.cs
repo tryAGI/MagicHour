@@ -99,6 +99,11 @@ namespace MagicHour
         /// Default Value: Lip Sync - dateTime<br/>
         /// Example: My Lip Sync video
         /// </param>
+        /// <param name="resolution">
+        /// Defaults to 480p. 720p and higher require a paid account. Each started second is billed at the selected resolution. The source video limits output resolution.<br/>
+        /// Default Value: 480p<br/>
+        /// Example: 480p
+        /// </param>
         /// <param name="startSeconds">
         /// Start time of your clip (seconds). Must be ≥ 0.<br/>
         /// Example: 0
@@ -108,7 +113,7 @@ namespace MagicHour
         /// Example: 5
         /// </param>
         /// <param name="maxFpsLimit">
-        /// Defines the maximum FPS (frames per second) for the output video. If the input video's FPS is lower than this limit, the output video will retain the input FPS. This is useful for reducing unnecessary frame usage in scenarios where high FPS is not required.<br/>
+        /// Caps the output frame rate. This does not change the price.<br/>
         /// Example: 12
         /// </param>
         /// <param name="assets">
@@ -127,6 +132,7 @@ namespace MagicHour
             global::MagicHour.LipSyncCreateVideoRequestAssets assets,
             string? idempotencyKey = default,
             string? name = default,
+            global::MagicHour.LipSyncCreateVideoRequestResolution? resolution = default,
             double? maxFpsLimit = default,
             global::MagicHour.LipSyncCreateVideoRequestStyle? style = default,
             global::MagicHour.AutoSDKRequestOptions? requestOptions = default,

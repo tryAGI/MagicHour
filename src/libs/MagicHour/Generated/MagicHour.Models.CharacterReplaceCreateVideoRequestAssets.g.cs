@@ -9,10 +9,9 @@ namespace MagicHour
     public sealed partial class CharacterReplaceCreateVideoRequestAssets
     {
         /// <summary>
-        /// Source video containing the subject to replace or animate. This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// Source video containing the subject to replace or animate. Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/1234.mp4
         /// </summary>
         /// <example>api-assets/id/1234.mp4</example>
@@ -21,10 +20,9 @@ namespace MagicHour
         public required string VideoFilePath { get; set; }
 
         /// <summary>
-        /// Reference character image used as the replacement or animation target. This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// Reference character image used as the replacement or animation target. Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/5678.png
         /// </summary>
         /// <example>api-assets/id/5678.png</example>
@@ -42,17 +40,15 @@ namespace MagicHour
         /// Initializes a new instance of the <see cref="CharacterReplaceCreateVideoRequestAssets" /> class.
         /// </summary>
         /// <param name="videoFilePath">
-        /// Source video containing the subject to replace or animate. This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// Source video containing the subject to replace or animate. Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/1234.mp4
         /// </param>
         /// <param name="imageFilePath">
-        /// Reference character image used as the replacement or animation target. This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// Reference character image used as the replacement or animation target. Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/5678.png
         /// </param>
 #if NET7_0_OR_GREATER

@@ -18,6 +18,16 @@ namespace MagicHour
         public string? Name { get; set; }
 
         /// <summary>
+        /// Defaults to 480p. 720p and higher require a paid account. Each started second is billed at the selected resolution. The source video limits output resolution.<br/>
+        /// Default Value: 480p<br/>
+        /// Example: 480p
+        /// </summary>
+        /// <example>480p</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("resolution")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::MagicHour.JsonConverters.FaceSwapCreateVideoRequestResolutionJsonConverter))]
+        public global::MagicHour.FaceSwapCreateVideoRequestResolution? Resolution { get; set; }
+
+        /// <summary>
         /// Start time of your clip (seconds). Must be ≥ 0.<br/>
         /// Example: 0
         /// </summary>
@@ -78,6 +88,11 @@ namespace MagicHour
         /// Default Value: Face Swap - dateTime<br/>
         /// Example: My Face Swap video
         /// </param>
+        /// <param name="resolution">
+        /// Defaults to 480p. 720p and higher require a paid account. Each started second is billed at the selected resolution. The source video limits output resolution.<br/>
+        /// Default Value: 480p<br/>
+        /// Example: 480p
+        /// </param>
         /// <param name="style">
         /// Style of the face swap video.<br/>
         /// Example: {"version":"default"}
@@ -90,9 +105,11 @@ namespace MagicHour
             float endSeconds,
             global::MagicHour.FaceSwapCreateVideoRequestAssets assets,
             string? name,
+            global::MagicHour.FaceSwapCreateVideoRequestResolution? resolution,
             global::MagicHour.FaceSwapCreateVideoRequestStyle? style)
         {
             this.Name = name;
+            this.Resolution = resolution;
             this.StartSeconds = startSeconds;
             this.EndSeconds = endSeconds;
             this.Style = style;

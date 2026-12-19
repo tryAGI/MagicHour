@@ -23,10 +23,9 @@ namespace MagicHour
 
         /// <summary>
         /// This is the image from which the face is extracted. The value is required if `face_swap_mode` is `all-faces`.<br/>
-        /// This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/1234.png
         /// </summary>
         /// <example>api-assets/id/1234.png</example>
@@ -42,10 +41,9 @@ namespace MagicHour
         public global::System.Collections.Generic.IList<global::MagicHour.FaceSwapPhotoCreateImageRequestAssetsFaceMapping>? FaceMappings { get; set; }
 
         /// <summary>
-        /// This is the image where the face from the source image will be placed. This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// This is the image where the face from the source image will be placed. Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/1234.png
         /// </summary>
         /// <example>api-assets/id/1234.png</example>
@@ -63,10 +61,9 @@ namespace MagicHour
         /// Initializes a new instance of the <see cref="FaceSwapPhotoCreateImageRequestAssets" /> class.
         /// </summary>
         /// <param name="targetFilePath">
-        /// This is the image where the face from the source image will be placed. This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// This is the image where the face from the source image will be placed. Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/1234.png
         /// </param>
         /// <param name="faceSwapMode">
@@ -78,10 +75,9 @@ namespace MagicHour
         /// </param>
         /// <param name="sourceFilePath">
         /// This is the image from which the face is extracted. The value is required if `face_swap_mode` is `all-faces`.<br/>
-        /// This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/1234.png
         /// </param>
         /// <param name="faceMappings">

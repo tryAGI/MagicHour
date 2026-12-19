@@ -18,12 +18,13 @@ namespace MagicHour
         public string? Name { get; set; }
 
         /// <summary>
-        /// Constrains the larger dimension (height or width) of the output. Omit to use the maximum allowed for your plan (capped at 2048px). Values above your plan maximum are clamped down to your plan's maximum.<br/>
-        /// Example: 512
+        /// 1k and 2k require a paid account. This setting overrides `max_resolution`.<br/>
+        /// Example: 1k
         /// </summary>
-        /// <example>512</example>
-        [global::System.Text.Json.Serialization.JsonPropertyName("max_resolution")]
-        public int? MaxResolution { get; set; }
+        /// <example>1k</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("resolution")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::MagicHour.JsonConverters.HeadSwapCreateImageRequestResolutionJsonConverter))]
+        public global::MagicHour.HeadSwapCreateImageRequestResolution? Resolution { get; set; }
 
         /// <summary>
         /// Provide the body and head images for head swap
@@ -49,9 +50,9 @@ namespace MagicHour
         /// Default Value: Head Swap - dateTime<br/>
         /// Example: My Head Swap image
         /// </param>
-        /// <param name="maxResolution">
-        /// Constrains the larger dimension (height or width) of the output. Omit to use the maximum allowed for your plan (capped at 2048px). Values above your plan maximum are clamped down to your plan's maximum.<br/>
-        /// Example: 512
+        /// <param name="resolution">
+        /// 1k and 2k require a paid account. This setting overrides `max_resolution`.<br/>
+        /// Example: 1k
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -59,10 +60,10 @@ namespace MagicHour
         public HeadSwapCreateImageRequest(
             global::MagicHour.HeadSwapCreateImageRequestAssets assets,
             string? name,
-            int? maxResolution)
+            global::MagicHour.HeadSwapCreateImageRequestResolution? resolution)
         {
             this.Name = name;
-            this.MaxResolution = maxResolution;
+            this.Resolution = resolution;
             this.Assets = assets ?? throw new global::System.ArgumentNullException(nameof(assets));
         }
 

@@ -18,6 +18,16 @@ namespace MagicHour
         public string? Name { get; set; }
 
         /// <summary>
+        /// Defaults to 480p. 720p and higher require a paid account. Each started second is billed at the selected resolution. The source video limits output resolution.<br/>
+        /// Default Value: 480p<br/>
+        /// Example: 480p
+        /// </summary>
+        /// <example>480p</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("resolution")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::MagicHour.JsonConverters.LipSyncCreateVideoRequestResolutionJsonConverter))]
+        public global::MagicHour.LipSyncCreateVideoRequestResolution? Resolution { get; set; }
+
+        /// <summary>
         /// Start time of your clip (seconds). Must be ≥ 0.<br/>
         /// Example: 0
         /// </summary>
@@ -36,7 +46,7 @@ namespace MagicHour
         public required float EndSeconds { get; set; }
 
         /// <summary>
-        /// Defines the maximum FPS (frames per second) for the output video. If the input video's FPS is lower than this limit, the output video will retain the input FPS. This is useful for reducing unnecessary frame usage in scenarios where high FPS is not required.<br/>
+        /// Caps the output frame rate. This does not change the price.<br/>
         /// Example: 12
         /// </summary>
         /// <example>12</example>
@@ -84,8 +94,13 @@ namespace MagicHour
         /// Default Value: Lip Sync - dateTime<br/>
         /// Example: My Lip Sync video
         /// </param>
+        /// <param name="resolution">
+        /// Defaults to 480p. 720p and higher require a paid account. Each started second is billed at the selected resolution. The source video limits output resolution.<br/>
+        /// Default Value: 480p<br/>
+        /// Example: 480p
+        /// </param>
         /// <param name="maxFpsLimit">
-        /// Defines the maximum FPS (frames per second) for the output video. If the input video's FPS is lower than this limit, the output video will retain the input FPS. This is useful for reducing unnecessary frame usage in scenarios where high FPS is not required.<br/>
+        /// Caps the output frame rate. This does not change the price.<br/>
         /// Example: 12
         /// </param>
         /// <param name="style">
@@ -99,10 +114,12 @@ namespace MagicHour
             float endSeconds,
             global::MagicHour.LipSyncCreateVideoRequestAssets assets,
             string? name,
+            global::MagicHour.LipSyncCreateVideoRequestResolution? resolution,
             double? maxFpsLimit,
             global::MagicHour.LipSyncCreateVideoRequestStyle? style)
         {
             this.Name = name;
+            this.Resolution = resolution;
             this.StartSeconds = startSeconds;
             this.EndSeconds = endSeconds;
             this.MaxFpsLimit = maxFpsLimit;

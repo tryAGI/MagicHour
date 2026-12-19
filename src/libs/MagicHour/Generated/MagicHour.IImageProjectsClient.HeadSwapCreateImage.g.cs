@@ -6,7 +6,7 @@ namespace MagicHour
     {
         /// <summary>
         /// Head Swap<br/>
-        /// Swap a head onto a body image. Each image costs 10 credits. Output resolution depends on your subscription; you may set `max_resolution` lower than your plan maximum if desired.
+        /// Swap a head onto a body image. Images start at 10 credits. Cost depends on the selected resolution.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -41,7 +41,7 @@ namespace MagicHour
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Head Swap<br/>
-        /// Swap a head onto a body image. Each image costs 10 credits. Output resolution depends on your subscription; you may set `max_resolution` lower than your plan maximum if desired.
+        /// Swap a head onto a body image. Images start at 10 credits. Cost depends on the selected resolution.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -76,7 +76,7 @@ namespace MagicHour
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Head Swap<br/>
-        /// Swap a head onto a body image. Each image costs 10 credits. Output resolution depends on your subscription; you may set `max_resolution` lower than your plan maximum if desired.
+        /// Swap a head onto a body image. Images start at 10 credits. Cost depends on the selected resolution.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -87,9 +87,9 @@ namespace MagicHour
         /// Default Value: Head Swap - dateTime<br/>
         /// Example: My Head Swap image
         /// </param>
-        /// <param name="maxResolution">
-        /// Constrains the larger dimension (height or width) of the output. Omit to use the maximum allowed for your plan (capped at 2048px). Values above your plan maximum are clamped down to your plan's maximum.<br/>
-        /// Example: 512
+        /// <param name="resolution">
+        /// 1k and 2k require a paid account. This setting overrides `max_resolution`.<br/>
+        /// Example: 1k
         /// </param>
         /// <param name="assets">
         /// Provide the body and head images for head swap
@@ -101,7 +101,7 @@ namespace MagicHour
             global::MagicHour.HeadSwapCreateImageRequestAssets assets,
             string? idempotencyKey = default,
             string? name = default,
-            int? maxResolution = default,
+            global::MagicHour.HeadSwapCreateImageRequestResolution? resolution = default,
             global::MagicHour.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }

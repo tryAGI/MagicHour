@@ -77,6 +77,7 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::MagicHour.CharacterReplaceCreateVideoRequestStylePoint>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoRequestStylePoint))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoRequestResolution), TypeInfoPropertyName = "FaceSwapCreateVideoRequestResolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoRequestStyle))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoRequestStyleVersion), TypeInfoPropertyName = "FaceSwapCreateVideoRequestStyleVersion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoRequestAssets))]
@@ -91,6 +92,7 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.ImageToVideoCreateVideoRequestStyle))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.ImageToVideoCreateVideoRequestAssets))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.LipSyncCreateVideoRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.LipSyncCreateVideoRequestResolution), TypeInfoPropertyName = "LipSyncCreateVideoRequestResolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.LipSyncCreateVideoRequestAssets))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.LipSyncCreateVideoRequestAssetsVideoSource), TypeInfoPropertyName = "LipSyncCreateVideoRequestAssetsVideoSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.LipSyncCreateVideoRequestStyle))]
@@ -149,11 +151,13 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.BodySwapCreateImageRequestResolution), TypeInfoPropertyName = "BodySwapCreateImageRequestResolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.BodySwapCreateImageRequestAssets))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapPhotoCreateImageRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapPhotoCreateImageRequestResolution), TypeInfoPropertyName = "FaceSwapPhotoCreateImageRequestResolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapPhotoCreateImageRequestAssets))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapPhotoCreateImageRequestAssetsFaceSwapMode), TypeInfoPropertyName = "FaceSwapPhotoCreateImageRequestAssetsFaceSwapMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::MagicHour.FaceSwapPhotoCreateImageRequestAssetsFaceMapping>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapPhotoCreateImageRequestAssetsFaceMapping))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.HeadSwapCreateImageRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.HeadSwapCreateImageRequestResolution), TypeInfoPropertyName = "HeadSwapCreateImageRequestResolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.HeadSwapCreateImageRequestAssets))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.ImageBackgroundRemoverCreateImageRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.ImageBackgroundRemoverCreateImageRequestAssets))]
@@ -505,10 +509,6 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoResponse6))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoResponseCode5), TypeInfoPropertyName = "CharacterReplaceCreateVideoResponseCode52")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoResponse7))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoResponseCode6), TypeInfoPropertyName = "CharacterReplaceCreateVideoResponseCode62")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoResponse2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoResponseCode), TypeInfoPropertyName = "FaceSwapCreateVideoResponseCode2_3")]
     internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -519,6 +519,10 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoResponseCode6), TypeInfoPropertyName = "CharacterReplaceCreateVideoResponseCode62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoResponseCode), TypeInfoPropertyName = "FaceSwapCreateVideoResponseCode2_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoResponseCode2), TypeInfoPropertyName = "FaceSwapCreateVideoResponseCode22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoResponse4))]
@@ -954,12 +958,14 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoRequestResolution?), TypeInfoPropertyName = "NullableCharacterReplaceCreateVideoRequestResolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoRequestStyleMode?), TypeInfoPropertyName = "NullableCharacterReplaceCreateVideoRequestStyleMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoRequestStyleSelectionMode?), TypeInfoPropertyName = "NullableCharacterReplaceCreateVideoRequestStyleSelectionMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoRequestResolution?), TypeInfoPropertyName = "NullableFaceSwapCreateVideoRequestResolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoRequestStyleVersion?), TypeInfoPropertyName = "NullableFaceSwapCreateVideoRequestStyleVersion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoRequestAssetsFaceSwapMode?), TypeInfoPropertyName = "NullableFaceSwapCreateVideoRequestAssetsFaceSwapMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoRequestAssetsVideoSource?), TypeInfoPropertyName = "NullableFaceSwapCreateVideoRequestAssetsVideoSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.ImageToVideoCreateVideoRequestModel?), TypeInfoPropertyName = "NullableImageToVideoCreateVideoRequestModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.ImageToVideoCreateVideoRequestResolution?), TypeInfoPropertyName = "NullableImageToVideoCreateVideoRequestResolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.LipSyncCreateVideoRequestResolution?), TypeInfoPropertyName = "NullableLipSyncCreateVideoRequestResolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.LipSyncCreateVideoRequestAssetsVideoSource?), TypeInfoPropertyName = "NullableLipSyncCreateVideoRequestAssetsVideoSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.LipSyncCreateVideoRequestStyleGenerationMode?), TypeInfoPropertyName = "NullableLipSyncCreateVideoRequestStyleGenerationMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.TextToVideoCreateVideoRequestAspectRatio?), TypeInfoPropertyName = "NullableTextToVideoCreateVideoRequestAspectRatio2")]
@@ -983,7 +989,9 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.AiImageUpscalerCreateImageRequestStyleMode?), TypeInfoPropertyName = "NullableAiImageUpscalerCreateImageRequestStyleMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.AiMemeGeneratorCreateImageRequestStyleTemplate?), TypeInfoPropertyName = "NullableAiMemeGeneratorCreateImageRequestStyleTemplate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.BodySwapCreateImageRequestResolution?), TypeInfoPropertyName = "NullableBodySwapCreateImageRequestResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapPhotoCreateImageRequestResolution?), TypeInfoPropertyName = "NullableFaceSwapPhotoCreateImageRequestResolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapPhotoCreateImageRequestAssetsFaceSwapMode?), TypeInfoPropertyName = "NullableFaceSwapPhotoCreateImageRequestAssetsFaceSwapMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.HeadSwapCreateImageRequestResolution?), TypeInfoPropertyName = "NullableHeadSwapCreateImageRequestResolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.AiVoiceClonerCreateAudioRequestStyleLanguage?), TypeInfoPropertyName = "NullableAiVoiceClonerCreateAudioRequestStyleLanguage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.AiVoiceGeneratorCreateAudioRequestStyleVoiceName?), TypeInfoPropertyName = "NullableAiVoiceGeneratorCreateAudioRequestStyleVoiceName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.AiVoiceGeneratorCreateAudioRequestStyleLanguage?), TypeInfoPropertyName = "NullableAiVoiceGeneratorCreateAudioRequestStyleLanguage2")]
@@ -1011,14 +1019,6 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateVideoResponseCode4?), TypeInfoPropertyName = "NullableEstimateVideoResponseCode42")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioResponseCode?), TypeInfoPropertyName = "NullableEstimateAudioResponseCode2_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioResponseCode2?), TypeInfoPropertyName = "NullableEstimateAudioResponseCode22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioResponseCode3?), TypeInfoPropertyName = "NullableEstimateAudioResponseCode32")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioResponseCode4?), TypeInfoPropertyName = "NullableEstimateAudioResponseCode42")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListResponseItemType?), TypeInfoPropertyName = "NullableSavedItemsListResponseItemType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListResponseItemAssetMediaKind?), TypeInfoPropertyName = "NullableSavedItemsListResponseItemAssetMediaKind2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListResponseCode?), TypeInfoPropertyName = "NullableSavedItemsListResponseCode2_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListResponseCode2?), TypeInfoPropertyName = "NullableSavedItemsListResponseCode22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListResponseCode3?), TypeInfoPropertyName = "NullableSavedItemsListResponseCode32")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VoicesListResponseCode?), TypeInfoPropertyName = "NullableVoicesListResponseCode2_3")]
     internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -1029,6 +1029,14 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioResponseCode3?), TypeInfoPropertyName = "NullableEstimateAudioResponseCode32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioResponseCode4?), TypeInfoPropertyName = "NullableEstimateAudioResponseCode42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListResponseItemType?), TypeInfoPropertyName = "NullableSavedItemsListResponseItemType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListResponseItemAssetMediaKind?), TypeInfoPropertyName = "NullableSavedItemsListResponseItemAssetMediaKind2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListResponseCode?), TypeInfoPropertyName = "NullableSavedItemsListResponseCode2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListResponseCode2?), TypeInfoPropertyName = "NullableSavedItemsListResponseCode22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListResponseCode3?), TypeInfoPropertyName = "NullableSavedItemsListResponseCode32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VoicesListResponseCode?), TypeInfoPropertyName = "NullableVoicesListResponseCode2_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VoicesListResponseCode2?), TypeInfoPropertyName = "NullableVoicesListResponseCode22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VoicesListResponseCode3?), TypeInfoPropertyName = "NullableVoicesListResponseCode32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoAssetsGeneratePresignedUrlResponseCode?), TypeInfoPropertyName = "NullableVideoAssetsGeneratePresignedUrlResponseCode2_3")]
@@ -1525,6 +1533,10 @@ namespace MagicHour
 
                     || typeToConvert == typeof(global::MagicHour.CharacterReplaceCreateVideoRequestStyleSelectionMode?)
 
+                    || typeToConvert == typeof(global::MagicHour.FaceSwapCreateVideoRequestResolution)
+
+                    || typeToConvert == typeof(global::MagicHour.FaceSwapCreateVideoRequestResolution?)
+
                     || typeToConvert == typeof(global::MagicHour.FaceSwapCreateVideoRequestStyleVersion)
 
                     || typeToConvert == typeof(global::MagicHour.FaceSwapCreateVideoRequestStyleVersion?)
@@ -1544,6 +1556,10 @@ namespace MagicHour
                     || typeToConvert == typeof(global::MagicHour.ImageToVideoCreateVideoRequestResolution)
 
                     || typeToConvert == typeof(global::MagicHour.ImageToVideoCreateVideoRequestResolution?)
+
+                    || typeToConvert == typeof(global::MagicHour.LipSyncCreateVideoRequestResolution)
+
+                    || typeToConvert == typeof(global::MagicHour.LipSyncCreateVideoRequestResolution?)
 
                     || typeToConvert == typeof(global::MagicHour.LipSyncCreateVideoRequestAssetsVideoSource)
 
@@ -1637,9 +1653,17 @@ namespace MagicHour
 
                     || typeToConvert == typeof(global::MagicHour.BodySwapCreateImageRequestResolution?)
 
+                    || typeToConvert == typeof(global::MagicHour.FaceSwapPhotoCreateImageRequestResolution)
+
+                    || typeToConvert == typeof(global::MagicHour.FaceSwapPhotoCreateImageRequestResolution?)
+
                     || typeToConvert == typeof(global::MagicHour.FaceSwapPhotoCreateImageRequestAssetsFaceSwapMode)
 
                     || typeToConvert == typeof(global::MagicHour.FaceSwapPhotoCreateImageRequestAssetsFaceSwapMode?)
+
+                    || typeToConvert == typeof(global::MagicHour.HeadSwapCreateImageRequestResolution)
+
+                    || typeToConvert == typeof(global::MagicHour.HeadSwapCreateImageRequestResolution?)
 
                     || typeToConvert == typeof(global::MagicHour.AiVoiceClonerCreateAudioRequestStyleLanguage)
 
@@ -3340,6 +3364,16 @@ namespace MagicHour
                     return new global::MagicHour.JsonConverters.CharacterReplaceCreateVideoRequestStyleSelectionModeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::MagicHour.FaceSwapCreateVideoRequestResolution))
+                {
+                    return new global::MagicHour.JsonConverters.FaceSwapCreateVideoRequestResolutionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.FaceSwapCreateVideoRequestResolution?))
+                {
+                    return new global::MagicHour.JsonConverters.FaceSwapCreateVideoRequestResolutionNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::MagicHour.FaceSwapCreateVideoRequestStyleVersion))
                 {
                     return new global::MagicHour.JsonConverters.FaceSwapCreateVideoRequestStyleVersionJsonConverter();
@@ -3388,6 +3422,16 @@ namespace MagicHour
                 if (typeToConvert == typeof(global::MagicHour.ImageToVideoCreateVideoRequestResolution?))
                 {
                     return new global::MagicHour.JsonConverters.ImageToVideoCreateVideoRequestResolutionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.LipSyncCreateVideoRequestResolution))
+                {
+                    return new global::MagicHour.JsonConverters.LipSyncCreateVideoRequestResolutionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.LipSyncCreateVideoRequestResolution?))
+                {
+                    return new global::MagicHour.JsonConverters.LipSyncCreateVideoRequestResolutionNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::MagicHour.LipSyncCreateVideoRequestAssetsVideoSource))
@@ -3620,6 +3664,16 @@ namespace MagicHour
                     return new global::MagicHour.JsonConverters.BodySwapCreateImageRequestResolutionNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::MagicHour.FaceSwapPhotoCreateImageRequestResolution))
+                {
+                    return new global::MagicHour.JsonConverters.FaceSwapPhotoCreateImageRequestResolutionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.FaceSwapPhotoCreateImageRequestResolution?))
+                {
+                    return new global::MagicHour.JsonConverters.FaceSwapPhotoCreateImageRequestResolutionNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::MagicHour.FaceSwapPhotoCreateImageRequestAssetsFaceSwapMode))
                 {
                     return new global::MagicHour.JsonConverters.FaceSwapPhotoCreateImageRequestAssetsFaceSwapModeJsonConverter();
@@ -3628,6 +3682,16 @@ namespace MagicHour
                 if (typeToConvert == typeof(global::MagicHour.FaceSwapPhotoCreateImageRequestAssetsFaceSwapMode?))
                 {
                     return new global::MagicHour.JsonConverters.FaceSwapPhotoCreateImageRequestAssetsFaceSwapModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.HeadSwapCreateImageRequestResolution))
+                {
+                    return new global::MagicHour.JsonConverters.HeadSwapCreateImageRequestResolutionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.HeadSwapCreateImageRequestResolution?))
+                {
+                    return new global::MagicHour.JsonConverters.HeadSwapCreateImageRequestResolutionNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::MagicHour.AiVoiceClonerCreateAudioRequestStyleLanguage))

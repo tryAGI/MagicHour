@@ -18,7 +18,7 @@ namespace MagicHour
         public string? Name { get; set; }
 
         /// <summary>
-        /// The total duration of the output video in seconds. Supported durations depend on the chosen model:<br/>
+        /// Output duration in seconds. On Free, choose up to 10 seconds unless you've bought a qualifying credit pack or completed an Auto Reload. The selected model must also support the duration.<br/>
         /// * **`gemini-omni-1.2`**: any integer from 3 to 15<br/>
         /// * **`happywan`**: any integer from 2 to 45<br/>
         /// * **`kling-2.6`**: 5, 10<br/>
@@ -45,7 +45,7 @@ namespace MagicHour
 
         /// <summary>
         /// The AI model to use for video generation.<br/>
-        /// * `default`: automatically selects a model based on subscription tier, resolution and duration.<br/>
+        /// * `default`: selects a model based on your account's model access, resolution, and duration. A qualifying credit pack purchase or a successful Auto Reload gives a Free account Creator-level model access.<br/>
         /// * `gemini-omni-1.2`: Best for precise clips up to 15s, references, and high-resolution output.<br/>
         /// * `happywan`: Clips up to 45 seconds with native audio and end-frame control.<br/>
         /// * `kling-2.6`: Best for action, motion blur, and controlled camera moves.<br/>
@@ -74,8 +74,8 @@ namespace MagicHour
         public global::MagicHour.ImageToVideoCreateVideoRequestModel? Model { get; set; }
 
         /// <summary>
-        /// Controls the output video resolution. With no resolution or legacy quality override, Free requests use `480p` when `model` is omitted or set to `default`. Other requests default to `720p`.<br/>
-        /// When you choose a specific model on Free, pass `480p` explicitly for a model that supports it.<br/>
+        /// If you omit the resolution and legacy quality settings, the API uses `720p` or the model's fallback. On Free before a qualifying credit pack purchase or successful Auto Reload, omitting `model` or setting it to `default` uses `480p` instead.<br/>
+        /// If you select a model, specify a resolution your account and model support, such as `480p` for `ltx-2.5`.<br/>
         /// * **`gemini-omni-1.2`**: Supports 360p, 720p, 1080p, 4k.<br/>
         /// * **`happywan`**: Supports 480p, 720p, 1080p.<br/>
         /// * **`kling-2.6`**: Supports 720p, 1080p.<br/>
@@ -149,7 +149,7 @@ namespace MagicHour
         /// Initializes a new instance of the <see cref="ImageToVideoCreateVideoRequest" /> class.
         /// </summary>
         /// <param name="endSeconds">
-        /// The total duration of the output video in seconds. Supported durations depend on the chosen model:<br/>
+        /// Output duration in seconds. On Free, choose up to 10 seconds unless you've bought a qualifying credit pack or completed an Auto Reload. The selected model must also support the duration.<br/>
         /// * **`gemini-omni-1.2`**: any integer from 3 to 15<br/>
         /// * **`happywan`**: any integer from 2 to 45<br/>
         /// * **`kling-2.6`**: 5, 10<br/>
@@ -179,7 +179,7 @@ namespace MagicHour
         /// </param>
         /// <param name="model">
         /// The AI model to use for video generation.<br/>
-        /// * `default`: automatically selects a model based on subscription tier, resolution and duration.<br/>
+        /// * `default`: selects a model based on your account's model access, resolution, and duration. A qualifying credit pack purchase or a successful Auto Reload gives a Free account Creator-level model access.<br/>
         /// * `gemini-omni-1.2`: Best for precise clips up to 15s, references, and high-resolution output.<br/>
         /// * `happywan`: Clips up to 45 seconds with native audio and end-frame control.<br/>
         /// * `kling-2.6`: Best for action, motion blur, and controlled camera moves.<br/>
@@ -203,8 +203,8 @@ namespace MagicHour
         /// Example: ltx-2.5
         /// </param>
         /// <param name="resolution">
-        /// Controls the output video resolution. With no resolution or legacy quality override, Free requests use `480p` when `model` is omitted or set to `default`. Other requests default to `720p`.<br/>
-        /// When you choose a specific model on Free, pass `480p` explicitly for a model that supports it.<br/>
+        /// If you omit the resolution and legacy quality settings, the API uses `720p` or the model's fallback. On Free before a qualifying credit pack purchase or successful Auto Reload, omitting `model` or setting it to `default` uses `480p` instead.<br/>
+        /// If you select a model, specify a resolution your account and model support, such as `480p` for `ltx-2.5`.<br/>
         /// * **`gemini-omni-1.2`**: Supports 360p, 720p, 1080p, 4k.<br/>
         /// * **`happywan`**: Supports 480p, 720p, 1080p.<br/>
         /// * **`kling-2.6`**: Supports 720p, 1080p.<br/>

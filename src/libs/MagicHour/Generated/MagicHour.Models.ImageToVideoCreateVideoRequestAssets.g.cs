@@ -9,10 +9,9 @@ namespace MagicHour
     public sealed partial class ImageToVideoCreateVideoRequestAssets
     {
         /// <summary>
-        /// The path of the image file. This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// The path of the image file. Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/1234.png
         /// </summary>
         /// <example>api-assets/id/1234.png</example>
@@ -39,10 +38,9 @@ namespace MagicHour
         /// * **`veo3.1-lite`**: Supports 720p, 1080p. Requires a duration of 8 seconds or less.<br/>
         /// * **`wan-2.2`**: Not supported<br/>
         /// * **`wan-3.0`**: Supports 480p, 720p, 1080p.<br/>
-        /// This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/1234.png
         /// </summary>
         /// <example>api-assets/id/1234.png</example>
@@ -59,10 +57,9 @@ namespace MagicHour
         /// Initializes a new instance of the <see cref="ImageToVideoCreateVideoRequestAssets" /> class.
         /// </summary>
         /// <param name="imageFilePath">
-        /// The path of the image file. This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// The path of the image file. Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/1234.png
         /// </param>
         /// <param name="endImageFilePath">
@@ -84,10 +81,9 @@ namespace MagicHour
         /// * **`veo3.1-lite`**: Supports 720p, 1080p. Requires a duration of 8 seconds or less.<br/>
         /// * **`wan-2.2`**: Not supported<br/>
         /// * **`wan-3.0`**: Supports 480p, 720p, 1080p.<br/>
-        /// This value is either<br/>
-        /// - a direct URL to the file. The URL path must end in a supported file extension.<br/>
-        /// - `file_path` field from the response of the [upload urls API](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls).<br/>
-        /// See the [file upload guide](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls#input-file) for details.<br/>
+        /// Use one of these [input file options](https://docs.magichour.ai/integration/inputs-and-outputs#input-files).<br/>
+        /// - A direct file URL. The URL path must end in a supported extension. Keep any signed query parameters.<br/>
+        /// - The `file_path` from a [completed upload](https://docs.magichour.ai/integration/inputs-and-outputs#upload-process) or a compatible [saved asset](https://docs.magichour.ai/integration/inputs-and-outputs#reuse-saved-assets) on the same account.<br/>
         /// Example: api-assets/id/1234.png
         /// </param>
 #if NET7_0_OR_GREATER

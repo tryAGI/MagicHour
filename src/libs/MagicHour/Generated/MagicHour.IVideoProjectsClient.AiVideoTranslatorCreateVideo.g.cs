@@ -105,7 +105,7 @@ namespace MagicHour
         /// Example: Spanish
         /// </param>
         /// <param name="resolution">
-        /// Output video resolution. Defaults to 480p. 720p and 1080p require a paid plan.<br/>
+        /// Output video resolution. Defaults to 480p. 720p and 1080p require a paid account.<br/>
         /// Example: 480p
         /// </param>
         /// <param name="assets">
