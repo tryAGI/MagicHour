@@ -4,7 +4,7 @@
 namespace MagicHour
 {
     /// <summary>
-    /// What the account owner can do about the rejection, when the API knows more than the error code says. Currently only present for `insufficient_credits` on image-to-video requests from an account with Auto Reload on. `check_balance`: a refill is processing; resubmit the same request once the account balance covers it.
+    /// What the account owner can do about the rejection, when the API knows more than the error code says. Currently only present for `insufficient_credits` on video, image, or audio creation requests from an account with Auto Reload on. `check_balance` means a refill is processing. Resubmit the same request once the account balance covers it.
     /// </summary>
     public sealed partial class FaceSwapPhotoCreateImageResponseNextAction
     {

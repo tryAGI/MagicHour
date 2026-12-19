@@ -10,7 +10,7 @@ namespace MagicHour
     {
         /// <summary>
         /// Machine-readable error code.<br/>
-        /// - `insufficient_credits`: Purchase credits before retrying.<br/>
+        /// - `insufficient_credits`: Follow `next_action` when present. The billing link in `message` opens the Developer Hub.<br/>
         /// - `subscription_required`: Start a subscription before retrying.<br/>
         /// - `plan_upgrade_required`: Upgrade the subscription plan before retrying.
         /// </summary>
@@ -45,7 +45,7 @@ namespace MagicHour
         public double? CreditsRequired { get; set; }
 
         /// <summary>
-        /// What the account owner can do about the rejection, when the API knows more than the error code says. Currently only present for `insufficient_credits` on image-to-video requests from an account with Auto Reload on. `check_balance`: a refill is processing; resubmit the same request once the account balance covers it.
+        /// What the account owner can do about the rejection, when the API knows more than the error code says. Currently only present for `insufficient_credits` on video, image, or audio creation requests from an account with Auto Reload on. `check_balance` means a refill is processing. Resubmit the same request once the account balance covers it.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("next_action")]
         public global::MagicHour.FaceDetectionGetDetailsResponseNextAction? NextAction { get; set; }
@@ -61,7 +61,7 @@ namespace MagicHour
         /// </summary>
         /// <param name="code">
         /// Machine-readable error code.<br/>
-        /// - `insufficient_credits`: Purchase credits before retrying.<br/>
+        /// - `insufficient_credits`: Follow `next_action` when present. The billing link in `message` opens the Developer Hub.<br/>
         /// - `subscription_required`: Start a subscription before retrying.<br/>
         /// - `plan_upgrade_required`: Upgrade the subscription plan before retrying.
         /// </param>
@@ -78,7 +78,7 @@ namespace MagicHour
         /// Credits the request costs. Resubmit the same request once the account balance from `GET /v1/account` reaches this. Only present for `insufficient_credits`.
         /// </param>
         /// <param name="nextAction">
-        /// What the account owner can do about the rejection, when the API knows more than the error code says. Currently only present for `insufficient_credits` on image-to-video requests from an account with Auto Reload on. `check_balance`: a refill is processing; resubmit the same request once the account balance covers it.
+        /// What the account owner can do about the rejection, when the API knows more than the error code says. Currently only present for `insufficient_credits` on video, image, or audio creation requests from an account with Auto Reload on. `check_balance` means a refill is processing. Resubmit the same request once the account balance covers it.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
