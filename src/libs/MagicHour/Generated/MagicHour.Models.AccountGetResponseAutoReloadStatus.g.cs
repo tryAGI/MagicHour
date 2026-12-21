@@ -8,9 +8,9 @@ namespace MagicHour
     /// - `disabled`: off or never set up.<br/>
     /// - `active`: on, with no refill processing or blocked.<br/>
     /// - `auto_reload_pending`: a refill is processing. Check again shortly.<br/>
-    /// - `payment_failed`: the last refill payment failed and paused Auto Reload until the payment method is updated.<br/>
+    /// - `payment_failed`: the last refill failed and Auto Reload is paused. In [Developer Billing](https://magichour.ai/developer?tab=analytics-billing), update the payment method in Auto Reload and turn it back on.<br/>
     /// - `spending_limit_reached`: the monthly limit blocked the last refill.<br/>
-    /// After an `insufficient_credits` rejection, resubmit the same request once `credits` reaches that rejection's `credits_required`.<br/>
+    /// After an `insufficient_credits` rejection, resubmit the same request once `credits` covers its `credits_required`. If the rejection omits that field, estimate the same request first.<br/>
     /// Example: active
     /// </summary>
     public enum AccountGetResponseAutoReloadStatus
@@ -28,7 +28,7 @@ namespace MagicHour
         /// </summary>
         Disabled,
         /// <summary>
-        /// the last refill payment failed and paused Auto Reload until the payment method is updated.
+        /// the last refill failed and Auto Reload is paused. In [Developer Billing](https://magichour.ai/developer?tab=analytics-billing), update the payment method in Auto Reload and turn it back on.
         /// </summary>
         PaymentFailed,
         /// <summary>
