@@ -64,6 +64,7 @@ namespace MagicHour
         ///      --data '<br/>
         /// {<br/>
         ///   "name": "My Lip Sync video",<br/>
+        ///   "resolution": "480p",<br/>
         ///   "start_seconds": 0,<br/>
         ///   "end_seconds": 5,<br/>
         ///   "max_fps_limit": 12,<br/>
@@ -116,6 +117,7 @@ namespace MagicHour
         ///      --data '<br/>
         /// {<br/>
         ///   "name": "My Lip Sync video",<br/>
+        ///   "resolution": "480p",<br/>
         ///   "start_seconds": 0,<br/>
         ///   "end_seconds": 5,<br/>
         ///   "max_fps_limit": 12,<br/>
@@ -736,7 +738,7 @@ namespace MagicHour
         /// Example: My Lip Sync video
         /// </param>
         /// <param name="resolution">
-        /// Defaults to 480p. 720p and higher require a paid account. Each started second is billed at the selected resolution. The source video limits output resolution.<br/>
+        /// Defaults to 480p. 720p and higher require a paid plan, a qualifying credit pack purchase or a successful Auto Reload. Each started second is billed at the selected resolution. The source video limits output resolution.<br/>
         /// Default Value: 480p<br/>
         /// Example: 480p
         /// </param>

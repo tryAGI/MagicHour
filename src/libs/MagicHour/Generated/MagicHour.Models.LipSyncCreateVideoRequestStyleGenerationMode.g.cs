@@ -5,9 +5,9 @@ namespace MagicHour
 {
     /// <summary>
     /// Choose a lip sync mode. Pricing is per started second at the selected resolution.<br/>
-    /// * `lite` - Fast lip sync - best for simple videos.<br/>
-    /// * `standard` - Natural, accurate lip sync - best for most creators. Requires visible mouth movement in the opening seconds of the input video.<br/>
-    /// * `pro` - Premium fidelity with enhanced detail - best for professionals. Requires visible mouth movement in the opening seconds of the input video. Requires a paid account and costs twice the standard rate.<br/>
+    /// * `lite` - Fast lip sync - best for simple videos. Costs 25 credits per second at 480p.<br/>
+    /// * `standard` - Natural, accurate lip sync - best for most creators. Requires visible mouth movement in the opening seconds of the input video. Costs 25 credits per second at 480p.<br/>
+    /// * `pro` - Premium fidelity with enhanced detail - best for professionals. Requires visible mouth movement in the opening seconds of the input video. Costs 50 credits per second at 480p. Requires a paid plan, a qualifying credit pack purchase or a successful Auto Reload.<br/>
     /// If your source is a still image, including a still image saved as a static video, use [AI Talking Photo](https://docs.magichour.ai/api-reference/video-projects/ai-talking-photo) with the original image and your audio instead.<br/>
     /// Default Value: lite<br/>
     /// Example: lite

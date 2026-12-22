@@ -175,6 +175,7 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.AiVoiceGeneratorCreateAudioRequestStyleLanguage), TypeInfoPropertyName = "AiVoiceGeneratorCreateAudioRequestStyleLanguage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateImageTool), TypeInfoPropertyName = "EstimateImageTool2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateVideoTool), TypeInfoPropertyName = "EstimateVideoTool2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateVideoMode), TypeInfoPropertyName = "EstimateVideoMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioTool), TypeInfoPropertyName = "EstimateAudioTool2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListType), TypeInfoPropertyName = "SavedItemsListType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListStatus), TypeInfoPropertyName = "VideoProjectsListStatus2")]
@@ -508,7 +509,6 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoResponseCode4), TypeInfoPropertyName = "CharacterReplaceCreateVideoResponseCode42")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoResponse6))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoResponseCode5), TypeInfoPropertyName = "CharacterReplaceCreateVideoResponseCode52")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoResponse7))]
     internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -519,6 +519,7 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoResponse7))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.CharacterReplaceCreateVideoResponseCode6), TypeInfoPropertyName = "CharacterReplaceCreateVideoResponseCode62")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.FaceSwapCreateVideoResponse2))]
@@ -997,6 +998,7 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.AiVoiceGeneratorCreateAudioRequestStyleLanguage?), TypeInfoPropertyName = "NullableAiVoiceGeneratorCreateAudioRequestStyleLanguage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateImageTool?), TypeInfoPropertyName = "NullableEstimateImageTool2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateVideoTool?), TypeInfoPropertyName = "NullableEstimateVideoTool2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateVideoMode?), TypeInfoPropertyName = "NullableEstimateVideoMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioTool?), TypeInfoPropertyName = "NullableEstimateAudioTool2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListType?), TypeInfoPropertyName = "NullableSavedItemsListType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.VideoProjectsListStatus?), TypeInfoPropertyName = "NullableVideoProjectsListStatus2")]
@@ -1017,8 +1019,6 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateVideoResponseCode2?), TypeInfoPropertyName = "NullableEstimateVideoResponseCode22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateVideoResponseCode3?), TypeInfoPropertyName = "NullableEstimateVideoResponseCode32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateVideoResponseCode4?), TypeInfoPropertyName = "NullableEstimateVideoResponseCode42")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioResponseCode?), TypeInfoPropertyName = "NullableEstimateAudioResponseCode2_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioResponseCode2?), TypeInfoPropertyName = "NullableEstimateAudioResponseCode22")]
     internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -1029,6 +1029,8 @@ namespace MagicHour
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioResponseCode?), TypeInfoPropertyName = "NullableEstimateAudioResponseCode2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioResponseCode2?), TypeInfoPropertyName = "NullableEstimateAudioResponseCode22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioResponseCode3?), TypeInfoPropertyName = "NullableEstimateAudioResponseCode32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.EstimateAudioResponseCode4?), TypeInfoPropertyName = "NullableEstimateAudioResponseCode42")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::MagicHour.SavedItemsListResponseItemType?), TypeInfoPropertyName = "NullableSavedItemsListResponseItemType2")]
@@ -1684,6 +1686,10 @@ namespace MagicHour
                     || typeToConvert == typeof(global::MagicHour.EstimateVideoTool)
 
                     || typeToConvert == typeof(global::MagicHour.EstimateVideoTool?)
+
+                    || typeToConvert == typeof(global::MagicHour.EstimateVideoMode)
+
+                    || typeToConvert == typeof(global::MagicHour.EstimateVideoMode?)
 
                     || typeToConvert == typeof(global::MagicHour.EstimateAudioTool)
 
@@ -3742,6 +3748,16 @@ namespace MagicHour
                 if (typeToConvert == typeof(global::MagicHour.EstimateVideoTool?))
                 {
                     return new global::MagicHour.JsonConverters.EstimateVideoToolNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.EstimateVideoMode))
+                {
+                    return new global::MagicHour.JsonConverters.EstimateVideoModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::MagicHour.EstimateVideoMode?))
+                {
+                    return new global::MagicHour.JsonConverters.EstimateVideoModeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::MagicHour.EstimateAudioTool))

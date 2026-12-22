@@ -33,6 +33,7 @@ namespace MagicHour
             ref string? model,
             ref string? resolution,
             ref bool? audio,
+            ref global::MagicHour.EstimateVideoMode? mode,
             ref bool? hasVideoReference);
         partial void PrepareEstimateVideoRequest(
             global::System.Net.Http.HttpClient httpClient,
@@ -43,6 +44,7 @@ namespace MagicHour
             string? model,
             string? resolution,
             bool? audio,
+            global::MagicHour.EstimateVideoMode? mode,
             bool? hasVideoReference);
         partial void ProcessEstimateVideoResponse(
             global::System.Net.Http.HttpClient httpClient,
@@ -71,6 +73,7 @@ namespace MagicHour
         /// Example: 720p
         /// </param>
         /// <param name="audio"></param>
+        /// <param name="mode"></param>
         /// <param name="hasVideoReference"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -88,6 +91,7 @@ namespace MagicHour
             string? model = default,
             string? resolution = default,
             bool? audio = default,
+            global::MagicHour.EstimateVideoMode? mode = default,
             bool? hasVideoReference = default,
             global::MagicHour.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -99,6 +103,7 @@ namespace MagicHour
                 model: model,
                 resolution: resolution,
                 audio: audio,
+                mode: mode,
                 hasVideoReference: hasVideoReference,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
@@ -124,6 +129,7 @@ namespace MagicHour
         /// Example: 720p
         /// </param>
         /// <param name="audio"></param>
+        /// <param name="mode"></param>
         /// <param name="hasVideoReference"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -141,6 +147,7 @@ namespace MagicHour
             string? model = default,
             string? resolution = default,
             bool? audio = default,
+            global::MagicHour.EstimateVideoMode? mode = default,
             bool? hasVideoReference = default,
             global::MagicHour.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -155,6 +162,7 @@ namespace MagicHour
                 model: ref model,
                 resolution: ref resolution,
                 audio: ref audio,
+                mode: ref mode,
                 hasVideoReference: ref hasVideoReference);
 
 
@@ -190,6 +198,7 @@ namespace MagicHour
                                 .AddOptionalParameter("model", model)
                                 .AddOptionalParameter("resolution", resolution)
                                 .AddOptionalParameter("audio", audio?.ToString().ToLowerInvariant())
+                                .AddOptionalParameter("mode", mode?.ToValueString())
                                 .AddOptionalParameter("has_video_reference", hasVideoReference?.ToString().ToLowerInvariant())
                                 ;
                             var __path = __pathBuilder.ToString();
@@ -238,6 +247,7 @@ namespace MagicHour
                     model: model,
                     resolution: resolution,
                     audio: audio,
+                    mode: mode,
                     hasVideoReference: hasVideoReference);
 
                 return __httpRequest;

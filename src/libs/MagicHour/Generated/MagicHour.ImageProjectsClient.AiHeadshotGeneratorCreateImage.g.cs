@@ -63,7 +63,7 @@ namespace MagicHour
         ///      --header 'content-type: application/json' \<br/>
         ///      --data '<br/>
         /// {<br/>
-        ///   "name": "My Ai Headshot image",<br/>
+        ///   "name": "My AI Headshot image",<br/>
         ///   "style": {<br/>
         ///     "prompt": "Professional studio headshot with soft lighting and a neutral background"<br/>
         ///   },<br/>
@@ -110,7 +110,7 @@ namespace MagicHour
         ///      --header 'content-type: application/json' \<br/>
         ///      --data '<br/>
         /// {<br/>
-        ///   "name": "My Ai Headshot image",<br/>
+        ///   "name": "My AI Headshot image",<br/>
         ///   "style": {<br/>
         ///     "prompt": "Professional studio headshot with soft lighting and a neutral background"<br/>
         ///   },<br/>

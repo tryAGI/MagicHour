@@ -63,7 +63,7 @@ namespace MagicHour
         ///      --header 'content-type: application/json' \<br/>
         ///      --data '<br/>
         /// {<br/>
-        ///   "name": "My Ai Image Editor image",<br/>
+        ///   "name": "My AI Image Editor image",<br/>
         ///   "image_count": 1,<br/>
         ///   "model": "flux-2-klein",<br/>
         ///   "aspect_ratio": "1:1",<br/>
@@ -74,7 +74,7 @@ namespace MagicHour
         ///   "assets": {<br/>
         ///     "image_file_paths": [<br/>
         ///       "api-assets/id/1234.png",<br/>
-        ///       "api-assets/id/1235.png"<br/>
+        ///       "saved-items/user-id/item-id/collage-3c1b71cc-4a48-44f9-9230-a2870083ea12.jpg"<br/>
         ///     ]<br/>
         ///   }<br/>
         /// }<br/>
@@ -117,7 +117,7 @@ namespace MagicHour
         ///      --header 'content-type: application/json' \<br/>
         ///      --data '<br/>
         /// {<br/>
-        ///   "name": "My Ai Image Editor image",<br/>
+        ///   "name": "My AI Image Editor image",<br/>
         ///   "image_count": 1,<br/>
         ///   "model": "flux-2-klein",<br/>
         ///   "aspect_ratio": "1:1",<br/>
@@ -128,7 +128,7 @@ namespace MagicHour
         ///   "assets": {<br/>
         ///     "image_file_paths": [<br/>
         ///       "api-assets/id/1234.png",<br/>
-        ///       "api-assets/id/1235.png"<br/>
+        ///       "saved-items/user-id/item-id/collage-3c1b71cc-4a48-44f9-9230-a2870083ea12.jpg"<br/>
         ///     ]<br/>
         ///   }<br/>
         /// }<br/>

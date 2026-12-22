@@ -18,7 +18,7 @@ namespace MagicHour
         public string? Name { get; set; }
 
         /// <summary>
-        /// Defaults to 480p. 720p and higher require a paid account. Each started second is billed at the selected resolution. The source video limits output resolution.<br/>
+        /// Defaults to 480p. 720p and higher require a paid plan, a qualifying credit pack purchase or a successful Auto Reload. Each started second is billed at the selected resolution. The source video limits output resolution.<br/>
         /// Default Value: 480p<br/>
         /// Example: 480p
         /// </summary>
@@ -95,7 +95,7 @@ namespace MagicHour
         /// Example: My Lip Sync video
         /// </param>
         /// <param name="resolution">
-        /// Defaults to 480p. 720p and higher require a paid account. Each started second is billed at the selected resolution. The source video limits output resolution.<br/>
+        /// Defaults to 480p. 720p and higher require a paid plan, a qualifying credit pack purchase or a successful Auto Reload. Each started second is billed at the selected resolution. The source video limits output resolution.<br/>
         /// Default Value: 480p<br/>
         /// Example: 480p
         /// </param>

@@ -64,7 +64,7 @@ namespace MagicHour
         ///      --data '<br/>
         /// {<br/>
         ///   "name": "My Head Swap image",<br/>
-        ///   "max_resolution": 512,<br/>
+        ///   "resolution": "1k",<br/>
         ///   "assets": {<br/>
         ///     "body_file_path": "api-assets/id/1234.png",<br/>
         ///     "head_file_path": "api-assets/id/5678.png"<br/>
@@ -110,7 +110,7 @@ namespace MagicHour
         ///      --data '<br/>
         /// {<br/>
         ///   "name": "My Head Swap image",<br/>
-        ///   "max_resolution": 512,<br/>
+        ///   "resolution": "1k",<br/>
         ///   "assets": {<br/>
         ///     "body_file_path": "api-assets/id/1234.png",<br/>
         ///     "head_file_path": "api-assets/id/5678.png"<br/>

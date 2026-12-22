@@ -27,7 +27,7 @@ namespace MagicHour
         ///      --header 'content-type: application/json' \<br/>
         ///      --data '<br/>
         /// {<br/>
-        ///   "name": "My Image To Video video",<br/>
+        ///   "name": "My Image to Video video",<br/>
         ///   "end_seconds": 5,<br/>
         ///   "model": "ltx-2.5",<br/>
         ///   "resolution": "480p",<br/>
@@ -71,7 +71,7 @@ namespace MagicHour
         ///      --header 'content-type: application/json' \<br/>
         ///      --data '<br/>
         /// {<br/>
-        ///   "name": "My Image To Video video",<br/>
+        ///   "name": "My Image to Video video",<br/>
         ///   "end_seconds": 5,<br/>
         ///   "model": "ltx-2.5",<br/>
         ///   "resolution": "480p",<br/>

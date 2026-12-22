@@ -24,7 +24,7 @@ namespace MagicHour
         ///      --header 'content-type: application/json' \<br/>
         ///      --data '<br/>
         /// {<br/>
-        ///   "name": "My Ai Gif gif",<br/>
+        ///   "name": "My AI GIF gif",<br/>
         ///   "style": {<br/>
         ///     "prompt": "Cute dancing cat, pixel art"<br/>
         ///   },<br/>
@@ -58,7 +58,7 @@ namespace MagicHour
         ///      --header 'content-type: application/json' \<br/>
         ///      --data '<br/>
         /// {<br/>
-        ///   "name": "My Ai Gif gif",<br/>
+        ///   "name": "My AI GIF gif",<br/>
         ///   "style": {<br/>
         ///     "prompt": "Cute dancing cat, pixel art"<br/>
         ///   },<br/>

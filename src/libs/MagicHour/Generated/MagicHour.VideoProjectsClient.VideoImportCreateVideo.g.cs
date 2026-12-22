@@ -55,6 +55,23 @@ namespace MagicHour
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::MagicHour.ApiException"></exception>
+        /// <remarks>
+        /// curl --request POST \<br/>
+        ///      --url https://api.magichour.ai/v1/video-import \<br/>
+        ///      --header 'accept: application/json' \<br/>
+        ///      --header "authorization: Bearer $MAGIC_HOUR_API_KEY" \<br/>
+        ///      --header 'content-type: application/json' \<br/>
+        ///      --data '<br/>
+        /// {<br/>
+        ///   "name": "My Video Import video",<br/>
+        ///   "end_seconds": 5,<br/>
+        ///   "assets": {<br/>
+        ///     "video_file_path": "string",<br/>
+        ///     "image_file_path": "string"<br/>
+        ///   }<br/>
+        /// }<br/>
+        /// '
+        /// </remarks>
         public async global::System.Threading.Tasks.Task<global::MagicHour.VideoImportCreateVideoResponse> VideoImportCreateVideoAsync(
 
             global::MagicHour.VideoImportCreateVideoRequest request,
@@ -84,6 +101,23 @@ namespace MagicHour
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::MagicHour.ApiException"></exception>
+        /// <remarks>
+        /// curl --request POST \<br/>
+        ///      --url https://api.magichour.ai/v1/video-import \<br/>
+        ///      --header 'accept: application/json' \<br/>
+        ///      --header "authorization: Bearer $MAGIC_HOUR_API_KEY" \<br/>
+        ///      --header 'content-type: application/json' \<br/>
+        ///      --data '<br/>
+        /// {<br/>
+        ///   "name": "My Video Import video",<br/>
+        ///   "end_seconds": 5,<br/>
+        ///   "assets": {<br/>
+        ///     "video_file_path": "string",<br/>
+        ///     "image_file_path": "string"<br/>
+        ///   }<br/>
+        /// }<br/>
+        /// '
+        /// </remarks>
         public async global::System.Threading.Tasks.Task<global::MagicHour.AutoSDKHttpResponse<global::MagicHour.VideoImportCreateVideoResponse>> VideoImportCreateVideoAsResponseAsync(
 
             global::MagicHour.VideoImportCreateVideoRequest request,
