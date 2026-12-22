@@ -24,7 +24,7 @@ namespace MagicHour
         ///      --header 'content-type: application/json' \<br/>
         ///      --data '<br/>
         /// {<br/>
-        ///   "name": "My Qr Code image",<br/>
+        ///   "name": "My QR Code image",<br/>
         ///   "content": "https://magichour.ai",<br/>
         ///   "style": {<br/>
         ///     "art_style": "Watercolor"<br/>
@@ -58,7 +58,7 @@ namespace MagicHour
         ///      --header 'content-type: application/json' \<br/>
         ///      --data '<br/>
         /// {<br/>
-        ///   "name": "My Qr Code image",<br/>
+        ///   "name": "My QR Code image",<br/>
         ///   "content": "https://magichour.ai",<br/>
         ///   "style": {<br/>
         ///     "art_style": "Watercolor"<br/>

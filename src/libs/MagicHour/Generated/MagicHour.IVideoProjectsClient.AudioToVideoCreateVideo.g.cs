@@ -40,7 +40,7 @@ namespace MagicHour
         ///      --header 'content-type: application/json' \<br/>
         ///      --data '<br/>
         /// {<br/>
-        ///   "name": "My Audio To Video video",<br/>
+        ///   "name": "My Audio to Video video",<br/>
         ///   "start_seconds": 0,<br/>
         ///   "end_seconds": 5,<br/>
         ///   "resolution": "480p",<br/>
@@ -96,7 +96,7 @@ namespace MagicHour
         ///      --header 'content-type: application/json' \<br/>
         ///      --data '<br/>
         /// {<br/>
-        ///   "name": "My Audio To Video video",<br/>
+        ///   "name": "My Audio to Video video",<br/>
         ///   "start_seconds": 0,<br/>
         ///   "end_seconds": 5,<br/>
         ///   "resolution": "480p",<br/>

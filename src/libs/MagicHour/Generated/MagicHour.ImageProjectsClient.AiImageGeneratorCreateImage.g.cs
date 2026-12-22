@@ -63,7 +63,7 @@ namespace MagicHour
         ///      --header 'content-type: application/json' \<br/>
         ///      --data '<br/>
         /// {<br/>
-        ///   "name": "My Ai Image image",<br/>
+        ///   "name": "My AI Image image",<br/>
         ///   "image_count": 1,<br/>
         ///   "model": "z-image-turbo",<br/>
         ///   "aspect_ratio": "1:1",<br/>
@@ -112,7 +112,7 @@ namespace MagicHour
         ///      --header 'content-type: application/json' \<br/>
         ///      --data '<br/>
         /// {<br/>
-        ///   "name": "My Ai Image image",<br/>
+        ///   "name": "My AI Image image",<br/>
         ///   "image_count": 1,<br/>
         ///   "model": "z-image-turbo",<br/>
         ///   "aspect_ratio": "1:1",<br/>

@@ -64,6 +64,7 @@ namespace MagicHour
         ///      --data '<br/>
         /// {<br/>
         ///   "name": "My Face Swap image",<br/>
+        ///   "resolution": "1k",<br/>
         ///   "assets": {<br/>
         ///     "face_swap_mode": "all-faces",<br/>
         ///     "source_file_path": "api-assets/id/1234.png",<br/>
@@ -110,6 +111,7 @@ namespace MagicHour
         ///      --data '<br/>
         /// {<br/>
         ///   "name": "My Face Swap image",<br/>
+        ///   "resolution": "1k",<br/>
         ///   "assets": {<br/>
         ///     "face_swap_mode": "all-faces",<br/>
         ///     "source_file_path": "api-assets/id/1234.png",<br/>
