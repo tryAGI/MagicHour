@@ -6,8 +6,8 @@ namespace MagicHour
     /// <summary>
     /// Machine-readable error code.<br/>
     /// - `insufficient_credits`: Follow `next_action` when present. The billing link in `message` opens the Developer Hub.<br/>
-    /// - `subscription_required`: Start a subscription before retrying.<br/>
-    /// - `plan_upgrade_required`: Upgrade the subscription plan before retrying.
+    /// - `subscription_required`: Start a subscription before retrying. On Free, a qualifying credit pack purchase or successful Auto Reload also gives Creator-level access on supported endpoints.<br/>
+    /// - `plan_upgrade_required`: Upgrade the subscription plan before retrying. On Free, a qualifying credit pack purchase or successful Auto Reload also gives Creator-level models, durations and resolutions on supported endpoints.
     /// </summary>
     public enum AiImageEditorCreateImageResponseCode3
     {
@@ -16,11 +16,11 @@ namespace MagicHour
         /// </summary>
         InsufficientCredits,
         /// <summary>
-        /// Upgrade the subscription plan before retrying.
+        /// Upgrade the subscription plan before retrying. On Free, a qualifying credit pack purchase or successful Auto Reload also gives Creator-level models, durations and resolutions on supported endpoints.
         /// </summary>
         PlanUpgradeRequired,
         /// <summary>
-        /// Start a subscription before retrying.
+        /// Start a subscription before retrying. On Free, a qualifying credit pack purchase or successful Auto Reload also gives Creator-level access on supported endpoints.
         /// </summary>
         SubscriptionRequired,
     }

@@ -76,6 +76,14 @@ namespace MagicHour
         public required int CreditsCharged { get; set; }
 
         /// <summary>
+        /// Measured duration in seconds of the completed audio. Omitted when no measurement is available.<br/>
+        /// Example: 3.92F
+        /// </summary>
+        /// <example>3.92F</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("duration_seconds")]
+        public double? DurationSeconds { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("downloads")]
@@ -132,6 +140,10 @@ namespace MagicHour
         /// The name of the audio.<br/>
         /// Example: Example Name
         /// </param>
+        /// <param name="durationSeconds">
+        /// Measured duration in seconds of the completed audio. Omitted when no measurement is available.<br/>
+        /// Example: 3.92F
+        /// </param>
         /// <param name="error">
         /// In the case of an error, this object will contain the error encountered during video render<br/>
         /// Example: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
@@ -148,6 +160,7 @@ namespace MagicHour
             int creditsCharged,
             global::System.Collections.Generic.IList<global::MagicHour.AudioProjectsGetDetailsResponseDownload> downloads,
             string? name,
+            double? durationSeconds,
             global::MagicHour.AudioProjectsGetDetailsResponseError? error)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
@@ -157,6 +170,7 @@ namespace MagicHour
             this.CreatedAt = createdAt;
             this.Enabled = enabled;
             this.CreditsCharged = creditsCharged;
+            this.DurationSeconds = durationSeconds;
             this.Downloads = downloads ?? throw new global::System.ArgumentNullException(nameof(downloads));
             this.Error = error;
         }
