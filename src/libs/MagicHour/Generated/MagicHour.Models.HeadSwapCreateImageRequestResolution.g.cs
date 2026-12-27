@@ -5,7 +5,7 @@ namespace MagicHour
 {
     /// <summary>
     /// 1k and 2k require a paid account. This setting overrides `max_resolution`.<br/>
-    /// Example: 1k
+    /// Example: 640px
     /// </summary>
     public enum HeadSwapCreateImageRequestResolution
     {

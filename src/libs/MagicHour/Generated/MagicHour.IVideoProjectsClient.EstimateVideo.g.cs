@@ -22,6 +22,7 @@ namespace MagicHour
         /// Example: 720p
         /// </param>
         /// <param name="audio"></param>
+        /// <param name="hasReferences"></param>
         /// <param name="mode"></param>
         /// <param name="hasVideoReference"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -40,6 +41,7 @@ namespace MagicHour
             string? model = default,
             string? resolution = default,
             bool? audio = default,
+            bool? hasReferences = default,
             global::MagicHour.EstimateVideoMode? mode = default,
             bool? hasVideoReference = default,
             global::MagicHour.AutoSDKRequestOptions? requestOptions = default,
@@ -62,6 +64,7 @@ namespace MagicHour
         /// Example: 720p
         /// </param>
         /// <param name="audio"></param>
+        /// <param name="hasReferences"></param>
         /// <param name="mode"></param>
         /// <param name="hasVideoReference"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -80,6 +83,7 @@ namespace MagicHour
             string? model = default,
             string? resolution = default,
             bool? audio = default,
+            bool? hasReferences = default,
             global::MagicHour.EstimateVideoMode? mode = default,
             bool? hasVideoReference = default,
             global::MagicHour.AutoSDKRequestOptions? requestOptions = default,

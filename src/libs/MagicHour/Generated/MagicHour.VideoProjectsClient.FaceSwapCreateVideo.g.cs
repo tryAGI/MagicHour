@@ -767,7 +767,7 @@ namespace MagicHour
         /// Example: 0
         /// </param>
         /// <param name="endSeconds">
-        /// End time of your clip (seconds). Must be greater than start_seconds.<br/>
+        /// End time of your clip (seconds). Must be greater than start_seconds and no later than the end of the video.<br/>
         /// Example: 5
         /// </param>
         /// <param name="style">

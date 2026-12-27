@@ -19,9 +19,9 @@ namespace MagicHour
 
         /// <summary>
         /// 1k and 2k require a paid account. This setting overrides `max_resolution`.<br/>
-        /// Example: 1k
+        /// Example: 640px
         /// </summary>
-        /// <example>1k</example>
+        /// <example>640px</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("resolution")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::MagicHour.JsonConverters.HeadSwapCreateImageRequestResolutionJsonConverter))]
         public global::MagicHour.HeadSwapCreateImageRequestResolution? Resolution { get; set; }
@@ -52,7 +52,7 @@ namespace MagicHour
         /// </param>
         /// <param name="resolution">
         /// 1k and 2k require a paid account. This setting overrides `max_resolution`.<br/>
-        /// Example: 1k
+        /// Example: 640px
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

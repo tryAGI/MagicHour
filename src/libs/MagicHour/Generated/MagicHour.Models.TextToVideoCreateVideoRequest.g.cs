@@ -161,7 +161,7 @@ namespace MagicHour
 
         /// <summary>
         /// Name references without @ and refer to them as @name in style.prompt. Names must be unique, ignoring case. Maximum 50 references total. Omit for no references.<br/>
-        /// Reference media for video generation.<br/>
+        /// Reference media for video generation. If you omit `model` or set it to `default`, the API selects a model that supports references.<br/>
         /// Supported models and reference media:<br/>
         /// * **`gemini-omni-1.2`**: Supports images, videos. Up to 10 references, including at most 3 videos.<br/>
         /// * **`happywan`**: Supports images, videos, audio. Up to 10 references, including at most 1 video. Audio references require an image or video reference.<br/>
@@ -306,7 +306,7 @@ namespace MagicHour
         /// </param>
         /// <param name="references">
         /// Name references without @ and refer to them as @name in style.prompt. Names must be unique, ignoring case. Maximum 50 references total. Omit for no references.<br/>
-        /// Reference media for video generation.<br/>
+        /// Reference media for video generation. If you omit `model` or set it to `default`, the API selects a model that supports references.<br/>
         /// Supported models and reference media:<br/>
         /// * **`gemini-omni-1.2`**: Supports images, videos. Up to 10 references, including at most 3 videos.<br/>
         /// * **`happywan`**: Supports images, videos, audio. Up to 10 references, including at most 1 video. Audio references require an image or video reference.<br/>

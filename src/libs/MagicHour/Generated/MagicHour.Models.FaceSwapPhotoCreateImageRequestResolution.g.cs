@@ -5,7 +5,7 @@ namespace MagicHour
 {
     /// <summary>
     /// 1k and higher require a paid account. Omit this field to keep the default resolution limit and flat rate.<br/>
-    /// Example: 1k
+    /// Example: 640px
     /// </summary>
     public enum FaceSwapPhotoCreateImageRequestResolution
     {
