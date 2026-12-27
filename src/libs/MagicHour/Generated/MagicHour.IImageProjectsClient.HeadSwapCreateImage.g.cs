@@ -25,7 +25,7 @@ namespace MagicHour
         ///      --data '<br/>
         /// {<br/>
         ///   "name": "My Head Swap image",<br/>
-        ///   "resolution": "1k",<br/>
+        ///   "resolution": "640px",<br/>
         ///   "assets": {<br/>
         ///     "body_file_path": "api-assets/id/1234.png",<br/>
         ///     "head_file_path": "api-assets/id/5678.png"<br/>
@@ -60,7 +60,7 @@ namespace MagicHour
         ///      --data '<br/>
         /// {<br/>
         ///   "name": "My Head Swap image",<br/>
-        ///   "resolution": "1k",<br/>
+        ///   "resolution": "640px",<br/>
         ///   "assets": {<br/>
         ///     "body_file_path": "api-assets/id/1234.png",<br/>
         ///     "head_file_path": "api-assets/id/5678.png"<br/>
@@ -89,7 +89,7 @@ namespace MagicHour
         /// </param>
         /// <param name="resolution">
         /// 1k and 2k require a paid account. This setting overrides `max_resolution`.<br/>
-        /// Example: 1k
+        /// Example: 640px
         /// </param>
         /// <param name="assets">
         /// Provide the body and head images for head swap
