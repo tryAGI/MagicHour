@@ -7,6 +7,7 @@ namespace MagicHour
         /// <summary>
         /// Text-to-Video<br/>
         /// Generate a video from a text prompt. A prompt-only request needs `style.prompt` and `end_seconds`. Some models also support media `references`.<br/>
+        /// Sign in to [run a sample in the API Playground](https://magichour.ai/developer?tab=playground&amp;tool=text-to-video&amp;ref=docs-api-reference-playground&amp;utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=api-reference) without an API key. Running the sample uses credits.<br/>
         /// Use the returned `id` to [check the project](https://docs.magichour.ai/api-reference/video-projects/get-video-details) until its status is `complete`, then get the result from `downloads`.<br/>
         /// Credits are charged when the job is queued (`credits_charged` in the response). Failed jobs are refunded.<br/>
         /// See [Text-to-Video](https://magichour.ai/products/text-to-video) for examples.
@@ -46,6 +47,7 @@ namespace MagicHour
         /// <summary>
         /// Text-to-Video<br/>
         /// Generate a video from a text prompt. A prompt-only request needs `style.prompt` and `end_seconds`. Some models also support media `references`.<br/>
+        /// Sign in to [run a sample in the API Playground](https://magichour.ai/developer?tab=playground&amp;tool=text-to-video&amp;ref=docs-api-reference-playground&amp;utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=api-reference) without an API key. Running the sample uses credits.<br/>
         /// Use the returned `id` to [check the project](https://docs.magichour.ai/api-reference/video-projects/get-video-details) until its status is `complete`, then get the result from `downloads`.<br/>
         /// Credits are charged when the job is queued (`credits_charged` in the response). Failed jobs are refunded.<br/>
         /// See [Text-to-Video](https://magichour.ai/products/text-to-video) for examples.
@@ -85,6 +87,7 @@ namespace MagicHour
         /// <summary>
         /// Text-to-Video<br/>
         /// Generate a video from a text prompt. A prompt-only request needs `style.prompt` and `end_seconds`. Some models also support media `references`.<br/>
+        /// Sign in to [run a sample in the API Playground](https://magichour.ai/developer?tab=playground&amp;tool=text-to-video&amp;ref=docs-api-reference-playground&amp;utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=api-reference) without an API key. Running the sample uses credits.<br/>
         /// Use the returned `id` to [check the project](https://docs.magichour.ai/api-reference/video-projects/get-video-details) until its status is `complete`, then get the result from `downloads`.<br/>
         /// Credits are charged when the job is queued (`credits_charged` in the response). Failed jobs are refunded.<br/>
         /// See [Text-to-Video](https://magichour.ai/products/text-to-video) for examples.
@@ -188,7 +191,7 @@ namespace MagicHour
         /// Example: ltx-2.5
         /// </param>
         /// <param name="audio">
-        /// Whether to include audio in the video. Defaults to `false` if not specified.<br/>
+        /// Set to `true` to generate sound. For current model names, audio defaults to `false` even if `style.prompt` includes dialogue.<br/>
         /// Audio support varies by model:<br/>
         /// * **`gemini-omni-1.2`**: Toggle-able: no additional credits for audio<br/>
         /// * **`happywan`**: Toggle-able: no additional credits for audio<br/>

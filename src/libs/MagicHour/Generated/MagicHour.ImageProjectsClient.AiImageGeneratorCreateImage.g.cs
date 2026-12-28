@@ -45,7 +45,8 @@ namespace MagicHour
 
         /// <summary>
         /// AI Image Generator<br/>
-        /// Create an AI image with advanced model selection and quality controls.
+        /// Create an AI image with advanced model selection and quality controls.<br/>
+        /// Sign in to [run a sample in the API Playground](https://magichour.ai/developer?tab=playground&amp;tool=ai-image-generator&amp;ref=docs-api-reference-playground&amp;utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=api-reference) without an API key. Running the sample uses credits.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -94,7 +95,8 @@ namespace MagicHour
         }
         /// <summary>
         /// AI Image Generator<br/>
-        /// Create an AI image with advanced model selection and quality controls.
+        /// Create an AI image with advanced model selection and quality controls.<br/>
+        /// Sign in to [run a sample in the API Playground](https://magichour.ai/developer?tab=playground&amp;tool=ai-image-generator&amp;ref=docs-api-reference-playground&amp;utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=api-reference) without an API key. Running the sample uses credits.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -738,7 +740,8 @@ namespace MagicHour
         }
         /// <summary>
         /// AI Image Generator<br/>
-        /// Create an AI image with advanced model selection and quality controls.
+        /// Create an AI image with advanced model selection and quality controls.<br/>
+        /// Sign in to [run a sample in the API Playground](https://magichour.ai/developer?tab=playground&amp;tool=ai-image-generator&amp;ref=docs-api-reference-playground&amp;utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=api-reference) without an API key. Running the sample uses credits.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>

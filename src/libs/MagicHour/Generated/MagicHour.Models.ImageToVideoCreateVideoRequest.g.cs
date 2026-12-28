@@ -101,7 +101,7 @@ namespace MagicHour
         public global::MagicHour.ImageToVideoCreateVideoRequestResolution? Resolution { get; set; }
 
         /// <summary>
-        /// Whether to include audio in the video. Defaults to `false` if not specified.<br/>
+        /// Set to `true` to generate sound. For current model names, audio defaults to `false` even if `style.prompt` includes dialogue.<br/>
         /// Audio support varies by model:<br/>
         /// * **`gemini-omni-1.2`**: Toggle-able: no additional credits for audio<br/>
         /// * **`happywan`**: Toggle-able: no additional credits for audio<br/>
@@ -225,7 +225,7 @@ namespace MagicHour
         /// Example: 480p
         /// </param>
         /// <param name="audio">
-        /// Whether to include audio in the video. Defaults to `false` if not specified.<br/>
+        /// Set to `true` to generate sound. For current model names, audio defaults to `false` even if `style.prompt` includes dialogue.<br/>
         /// Audio support varies by model:<br/>
         /// * **`gemini-omni-1.2`**: Toggle-able: no additional credits for audio<br/>
         /// * **`happywan`**: Toggle-able: no additional credits for audio<br/>

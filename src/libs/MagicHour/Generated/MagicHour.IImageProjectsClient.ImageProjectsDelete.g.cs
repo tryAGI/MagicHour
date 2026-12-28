@@ -16,7 +16,7 @@ namespace MagicHour
         /// <exception cref="global::MagicHour.ApiException"></exception>
         /// <remarks>
         /// curl --request DELETE \<br/>
-        ///      --url https://api.magichour.ai/v1/image-projects/id \<br/>
+        ///      --url https://api.magichour.ai/v1/image-projects/cuid-example \<br/>
         ///      --header 'accept: application/json' \<br/>
         ///      --header "authorization: Bearer $MAGIC_HOUR_API_KEY"
         /// </remarks>
@@ -36,7 +36,7 @@ namespace MagicHour
         /// <exception cref="global::MagicHour.ApiException"></exception>
         /// <remarks>
         /// curl --request DELETE \<br/>
-        ///      --url https://api.magichour.ai/v1/image-projects/id \<br/>
+        ///      --url https://api.magichour.ai/v1/image-projects/cuid-example \<br/>
         ///      --header 'accept: application/json' \<br/>
         ///      --header "authorization: Bearer $MAGIC_HOUR_API_KEY"
         /// </remarks>

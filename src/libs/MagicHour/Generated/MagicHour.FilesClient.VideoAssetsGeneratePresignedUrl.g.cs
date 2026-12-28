@@ -51,12 +51,22 @@ namespace MagicHour
         /// - image: png, jpg, jpeg, jpe, jfif, heic, heif, webp, avif, jp2, tiff, tif, bmp<br/>
         /// - gif: gif, webp, webm<br/>
         /// &gt; Note: `gif` is only supported for face swap API `video_file_path` field.<br/>
-        /// Once you receive an upload URL, send a `PUT` request to upload the file directly.<br/>
-        /// Example:<br/>
+        /// To upload an MP4 with `PUT`, run this in Bash from the folder containing `video.mp4`. At the prompt, paste the full `upload_url` for that video, including its query string, without quotes. The URL authorizes the upload. Keep it private and omit your API key.<br/>
+        /// ```bash<br/>
+        /// (<br/>
+        ///   IFS= read -rsp "Paste upload_url: " upload_url || exit 1<br/>
+        ///   printf '\n' &gt;&amp;2<br/>
+        ///   status=$(curl --disable --silent --show-error --globoff --proto '=https' \<br/>
+        ///     --upload-file video.mp4 --output /dev/null --write-out '%{http_code}' \<br/>
+        ///     --url "$upload_url") || exit 1<br/>
+        ///   if [[ "$status" != 2?? ]]; then<br/>
+        ///     echo "Upload failed (HTTP $status)" &gt;&amp;2<br/>
+        ///     exit 1<br/>
+        ///   fi<br/>
+        ///   echo "Upload complete"<br/>
+        /// )<br/>
         /// ```<br/>
-        /// curl -X PUT --data-binary '@/path/to/file/video.mp4' \<br/>
-        ///   "https://videos.magichour.ai/api-assets/id/video.mp4?&lt;auth params from the API response&gt;"<br/>
-        /// ```
+        /// After the upload succeeds, use the `file_path` from the same response item as your project input.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -108,12 +118,22 @@ namespace MagicHour
         /// - image: png, jpg, jpeg, jpe, jfif, heic, heif, webp, avif, jp2, tiff, tif, bmp<br/>
         /// - gif: gif, webp, webm<br/>
         /// &gt; Note: `gif` is only supported for face swap API `video_file_path` field.<br/>
-        /// Once you receive an upload URL, send a `PUT` request to upload the file directly.<br/>
-        /// Example:<br/>
+        /// To upload an MP4 with `PUT`, run this in Bash from the folder containing `video.mp4`. At the prompt, paste the full `upload_url` for that video, including its query string, without quotes. The URL authorizes the upload. Keep it private and omit your API key.<br/>
+        /// ```bash<br/>
+        /// (<br/>
+        ///   IFS= read -rsp "Paste upload_url: " upload_url || exit 1<br/>
+        ///   printf '\n' &gt;&amp;2<br/>
+        ///   status=$(curl --disable --silent --show-error --globoff --proto '=https' \<br/>
+        ///     --upload-file video.mp4 --output /dev/null --write-out '%{http_code}' \<br/>
+        ///     --url "$upload_url") || exit 1<br/>
+        ///   if [[ "$status" != 2?? ]]; then<br/>
+        ///     echo "Upload failed (HTTP $status)" &gt;&amp;2<br/>
+        ///     exit 1<br/>
+        ///   fi<br/>
+        ///   echo "Upload complete"<br/>
+        /// )<br/>
         /// ```<br/>
-        /// curl -X PUT --data-binary '@/path/to/file/video.mp4' \<br/>
-        ///   "https://videos.magichour.ai/api-assets/id/video.mp4?&lt;auth params from the API response&gt;"<br/>
-        /// ```
+        /// After the upload succeeds, use the `file_path` from the same response item as your project input.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -753,12 +773,22 @@ namespace MagicHour
         /// - image: png, jpg, jpeg, jpe, jfif, heic, heif, webp, avif, jp2, tiff, tif, bmp<br/>
         /// - gif: gif, webp, webm<br/>
         /// &gt; Note: `gif` is only supported for face swap API `video_file_path` field.<br/>
-        /// Once you receive an upload URL, send a `PUT` request to upload the file directly.<br/>
-        /// Example:<br/>
+        /// To upload an MP4 with `PUT`, run this in Bash from the folder containing `video.mp4`. At the prompt, paste the full `upload_url` for that video, including its query string, without quotes. The URL authorizes the upload. Keep it private and omit your API key.<br/>
+        /// ```bash<br/>
+        /// (<br/>
+        ///   IFS= read -rsp "Paste upload_url: " upload_url || exit 1<br/>
+        ///   printf '\n' &gt;&amp;2<br/>
+        ///   status=$(curl --disable --silent --show-error --globoff --proto '=https' \<br/>
+        ///     --upload-file video.mp4 --output /dev/null --write-out '%{http_code}' \<br/>
+        ///     --url "$upload_url") || exit 1<br/>
+        ///   if [[ "$status" != 2?? ]]; then<br/>
+        ///     echo "Upload failed (HTTP $status)" &gt;&amp;2<br/>
+        ///     exit 1<br/>
+        ///   fi<br/>
+        ///   echo "Upload complete"<br/>
+        /// )<br/>
         /// ```<br/>
-        /// curl -X PUT --data-binary '@/path/to/file/video.mp4' \<br/>
-        ///   "https://videos.magichour.ai/api-assets/id/video.mp4?&lt;auth params from the API response&gt;"<br/>
-        /// ```
+        /// After the upload succeeds, use the `file_path` from the same response item as your project input.
         /// </summary>
         /// <param name="items">
         /// The list of assets to upload. The response array will match the order of items in the request body.<br/>
