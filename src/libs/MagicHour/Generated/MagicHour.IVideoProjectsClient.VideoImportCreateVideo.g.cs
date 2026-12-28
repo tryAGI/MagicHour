@@ -27,8 +27,8 @@ namespace MagicHour
         ///   "name": "My Video Import video",<br/>
         ///   "end_seconds": 5,<br/>
         ///   "assets": {<br/>
-        ///     "video_file_path": "string",<br/>
-        ///     "image_file_path": "string"<br/>
+        ///     "video_file_path": "api-assets/id/1234.mp4",<br/>
+        ///     "image_file_path": "api-assets/id/1234.png"<br/>
         ///   }<br/>
         /// }<br/>
         /// '
@@ -62,8 +62,8 @@ namespace MagicHour
         ///   "name": "My Video Import video",<br/>
         ///   "end_seconds": 5,<br/>
         ///   "assets": {<br/>
-        ///     "video_file_path": "string",<br/>
-        ///     "image_file_path": "string"<br/>
+        ///     "video_file_path": "api-assets/id/1234.mp4",<br/>
+        ///     "image_file_path": "api-assets/id/1234.png"<br/>
         ///   }<br/>
         /// }<br/>
         /// '

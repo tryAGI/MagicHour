@@ -9,15 +9,19 @@ namespace MagicHour
     public sealed partial class VideoImportCreateVideoRequestAssets
     {
         /// <summary>
-        /// Video to import. The file_path returned by the upload urls API.
+        /// Video to import. The file_path returned by the upload urls API.<br/>
+        /// Example: api-assets/id/1234.mp4
         /// </summary>
+        /// <example>api-assets/id/1234.mp4</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("video_file_path")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string VideoFilePath { get; set; }
 
         /// <summary>
-        /// Poster image shown for the video. The file_path returned by the upload urls API.
+        /// Poster image shown for the video. The file_path returned by the upload urls API.<br/>
+        /// Example: api-assets/id/1234.png
         /// </summary>
+        /// <example>api-assets/id/1234.png</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("image_file_path")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string ImageFilePath { get; set; }
@@ -32,10 +36,12 @@ namespace MagicHour
         /// Initializes a new instance of the <see cref="VideoImportCreateVideoRequestAssets" /> class.
         /// </summary>
         /// <param name="videoFilePath">
-        /// Video to import. The file_path returned by the upload urls API.
+        /// Video to import. The file_path returned by the upload urls API.<br/>
+        /// Example: api-assets/id/1234.mp4
         /// </param>
         /// <param name="imageFilePath">
-        /// Poster image shown for the video. The file_path returned by the upload urls API.
+        /// Poster image shown for the video. The file_path returned by the upload urls API.<br/>
+        /// Example: api-assets/id/1234.png
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

@@ -46,8 +46,12 @@ namespace MagicHour
         /// <summary>
         /// Image-to-Video<br/>
         /// Animate a starting image. Set `assets.image_file_path` to a direct image file URL or the `file_path` from [Generate Upload URLs](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls). Set `end_seconds` for the clip length and use `style.prompt` to guide the motion. For models that support an end frame, set `assets.end_image_file_path` to the final image.<br/>
+        /// Sign in to [run a sample in the API Playground](https://magichour.ai/developer?tab=playground&amp;tool=image-to-video&amp;ref=docs-api-reference-playground&amp;utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=api-reference) without an API key. Running the sample uses credits.<br/>
         /// Use the returned `id` to [check the project](https://docs.magichour.ai/api-reference/video-projects/get-video-details) until its status is `complete`, then get the result from `downloads`.<br/>
         /// Credits are charged when the job is queued (`credits_charged` in the response). Failed jobs are refunded.<br/>
+        /// ### Plan a 60-second landscape clip<br/>
+        /// Start with a 16:9 image and set `model` to `ltx-2.5`, `end_seconds` to `60`, and `resolution` to `1080p`. One job uses 4320 credits and requires Creator-level access.<br/>
+        /// The 1080p setting delivers a 1920 × 1080 video for a 16:9 source. LTX-2.5 generates at a lower resolution and upscales during export, so this setting cannot meet a native 1080p requirement.<br/>
         /// See [Image-to-Video](https://magichour.ai/products/image-to-video) for examples.
         /// </summary>
         /// <param name="idempotencyKey">
@@ -101,8 +105,12 @@ namespace MagicHour
         /// <summary>
         /// Image-to-Video<br/>
         /// Animate a starting image. Set `assets.image_file_path` to a direct image file URL or the `file_path` from [Generate Upload URLs](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls). Set `end_seconds` for the clip length and use `style.prompt` to guide the motion. For models that support an end frame, set `assets.end_image_file_path` to the final image.<br/>
+        /// Sign in to [run a sample in the API Playground](https://magichour.ai/developer?tab=playground&amp;tool=image-to-video&amp;ref=docs-api-reference-playground&amp;utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=api-reference) without an API key. Running the sample uses credits.<br/>
         /// Use the returned `id` to [check the project](https://docs.magichour.ai/api-reference/video-projects/get-video-details) until its status is `complete`, then get the result from `downloads`.<br/>
         /// Credits are charged when the job is queued (`credits_charged` in the response). Failed jobs are refunded.<br/>
+        /// ### Plan a 60-second landscape clip<br/>
+        /// Start with a 16:9 image and set `model` to `ltx-2.5`, `end_seconds` to `60`, and `resolution` to `1080p`. One job uses 4320 credits and requires Creator-level access.<br/>
+        /// The 1080p setting delivers a 1920 × 1080 video for a 16:9 source. LTX-2.5 generates at a lower resolution and upscales during export, so this setting cannot meet a native 1080p requirement.<br/>
         /// See [Image-to-Video](https://magichour.ai/products/image-to-video) for examples.
         /// </summary>
         /// <param name="idempotencyKey">
@@ -751,8 +759,12 @@ namespace MagicHour
         /// <summary>
         /// Image-to-Video<br/>
         /// Animate a starting image. Set `assets.image_file_path` to a direct image file URL or the `file_path` from [Generate Upload URLs](https://docs.magichour.ai/api-reference/files/generate-asset-upload-urls). Set `end_seconds` for the clip length and use `style.prompt` to guide the motion. For models that support an end frame, set `assets.end_image_file_path` to the final image.<br/>
+        /// Sign in to [run a sample in the API Playground](https://magichour.ai/developer?tab=playground&amp;tool=image-to-video&amp;ref=docs-api-reference-playground&amp;utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=api-reference) without an API key. Running the sample uses credits.<br/>
         /// Use the returned `id` to [check the project](https://docs.magichour.ai/api-reference/video-projects/get-video-details) until its status is `complete`, then get the result from `downloads`.<br/>
         /// Credits are charged when the job is queued (`credits_charged` in the response). Failed jobs are refunded.<br/>
+        /// ### Plan a 60-second landscape clip<br/>
+        /// Start with a 16:9 image and set `model` to `ltx-2.5`, `end_seconds` to `60`, and `resolution` to `1080p`. One job uses 4320 credits and requires Creator-level access.<br/>
+        /// The 1080p setting delivers a 1920 × 1080 video for a 16:9 source. LTX-2.5 generates at a lower resolution and upscales during export, so this setting cannot meet a native 1080p requirement.<br/>
         /// See [Image-to-Video](https://magichour.ai/products/image-to-video) for examples.
         /// </summary>
         /// <param name="idempotencyKey">
@@ -833,7 +845,7 @@ namespace MagicHour
         /// Example: 480p
         /// </param>
         /// <param name="audio">
-        /// Whether to include audio in the video. Defaults to `false` if not specified.<br/>
+        /// Set to `true` to generate sound. For current model names, audio defaults to `false` even if `style.prompt` includes dialogue.<br/>
         /// Audio support varies by model:<br/>
         /// * **`gemini-omni-1.2`**: Toggle-able: no additional credits for audio<br/>
         /// * **`happywan`**: Toggle-able: no additional credits for audio<br/>

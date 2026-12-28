@@ -18,7 +18,7 @@ namespace MagicHour
         /// <exception cref="global::MagicHour.ApiException"></exception>
         /// <remarks>
         /// curl --request GET \<br/>
-        ///      --url https://api.magichour.ai/v1/face-detection/id \<br/>
+        ///      --url https://api.magichour.ai/v1/face-detection/uuid-example \<br/>
         ///      --header 'accept: application/json' \<br/>
         ///      --header "authorization: Bearer $MAGIC_HOUR_API_KEY"
         /// </remarks>
@@ -40,7 +40,7 @@ namespace MagicHour
         /// <exception cref="global::MagicHour.ApiException"></exception>
         /// <remarks>
         /// curl --request GET \<br/>
-        ///      --url https://api.magichour.ai/v1/face-detection/id \<br/>
+        ///      --url https://api.magichour.ai/v1/face-detection/uuid-example \<br/>
         ///      --header 'accept: application/json' \<br/>
         ///      --header "authorization: Bearer $MAGIC_HOUR_API_KEY"
         /// </remarks>

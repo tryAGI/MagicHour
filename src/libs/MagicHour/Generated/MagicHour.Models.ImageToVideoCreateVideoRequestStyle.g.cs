@@ -9,7 +9,7 @@ namespace MagicHour
     public sealed partial class ImageToVideoCreateVideoRequestStyle
     {
         /// <summary>
-        /// The prompt used for the video. Maximum length depends on the model that runs, in characters:<br/>
+        /// Describe the scene. For dialogue or narration, choose a model that supports audio and set `"audio": true` at the top level. The model determines the character limit.<br/>
         /// * **`gemini-omni-1.2`**: 10000 characters.<br/>
         /// * **`happywan`**: 10000 characters.<br/>
         /// * **`kling-2.6`**: 2500 characters.<br/>
@@ -44,7 +44,7 @@ namespace MagicHour
         /// Initializes a new instance of the <see cref="ImageToVideoCreateVideoRequestStyle" /> class.
         /// </summary>
         /// <param name="prompt">
-        /// The prompt used for the video. Maximum length depends on the model that runs, in characters:<br/>
+        /// Describe the scene. For dialogue or narration, choose a model that supports audio and set `"audio": true` at the top level. The model determines the character limit.<br/>
         /// * **`gemini-omni-1.2`**: 10000 characters.<br/>
         /// * **`happywan`**: 10000 characters.<br/>
         /// * **`kling-2.6`**: 2500 characters.<br/>

@@ -6,7 +6,8 @@ namespace MagicHour
     {
         /// <summary>
         /// AI Image Editor<br/>
-        /// Edit images with AI.
+        /// Edit images with AI.<br/>
+        /// Sign in to [run a sample in the API Playground](https://magichour.ai/developer?tab=playground&amp;tool=ai-image-editor&amp;ref=docs-api-reference-playground&amp;utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=api-reference) without an API key. Running the sample uses credits.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -35,7 +36,7 @@ namespace MagicHour
         ///   "assets": {<br/>
         ///     "image_file_paths": [<br/>
         ///       "api-assets/id/1234.png",<br/>
-        ///       "saved-items/user-id/item-id/collage-3c1b71cc-4a48-44f9-9230-a2870083ea12.jpg"<br/>
+        ///       "saved-items/id/item-id/collage-3c1b71cc-4a48-44f9-9230-a2870083ea12.jpg"<br/>
         ///     ]<br/>
         ///   }<br/>
         /// }<br/>
@@ -49,7 +50,8 @@ namespace MagicHour
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// AI Image Editor<br/>
-        /// Edit images with AI.
+        /// Edit images with AI.<br/>
+        /// Sign in to [run a sample in the API Playground](https://magichour.ai/developer?tab=playground&amp;tool=ai-image-editor&amp;ref=docs-api-reference-playground&amp;utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=api-reference) without an API key. Running the sample uses credits.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -78,7 +80,7 @@ namespace MagicHour
         ///   "assets": {<br/>
         ///     "image_file_paths": [<br/>
         ///       "api-assets/id/1234.png",<br/>
-        ///       "saved-items/user-id/item-id/collage-3c1b71cc-4a48-44f9-9230-a2870083ea12.jpg"<br/>
+        ///       "saved-items/id/item-id/collage-3c1b71cc-4a48-44f9-9230-a2870083ea12.jpg"<br/>
         ///     ]<br/>
         ///   }<br/>
         /// }<br/>
@@ -92,7 +94,8 @@ namespace MagicHour
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// AI Image Editor<br/>
-        /// Edit images with AI.
+        /// Edit images with AI.<br/>
+        /// Sign in to [run a sample in the API Playground](https://magichour.ai/developer?tab=playground&amp;tool=ai-image-editor&amp;ref=docs-api-reference-playground&amp;utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=api-reference) without an API key. Running the sample uses credits.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
