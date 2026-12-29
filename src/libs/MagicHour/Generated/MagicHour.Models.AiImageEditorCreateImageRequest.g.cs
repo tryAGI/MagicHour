@@ -29,7 +29,7 @@ namespace MagicHour
         /// <summary>
         /// The AI model to use for image editing. Each model has different capabilities and costs.<br/>
         /// **Models:**<br/>
-        /// - `default` - Use the model we recommend, which will change over time. This is recommended unless you need a specific model. This is the default behavior.<br/>
+        /// - `default` - Use the model we recommend, which will change over time. This is recommended unless you need a specific model. This is the default behavior. Paid requests with more than 3 input images or a saved item use `nano-banana`.<br/>
         /// - `flux-2-klein` - from 5 credits/image<br/>
         ///   - Supported resolutions: 640px, 1k, 2k<br/>
         ///   - Available for tiers: free, creator, pro, business<br/>
@@ -188,7 +188,7 @@ namespace MagicHour
         /// <param name="model">
         /// The AI model to use for image editing. Each model has different capabilities and costs.<br/>
         /// **Models:**<br/>
-        /// - `default` - Use the model we recommend, which will change over time. This is recommended unless you need a specific model. This is the default behavior.<br/>
+        /// - `default` - Use the model we recommend, which will change over time. This is recommended unless you need a specific model. This is the default behavior. Paid requests with more than 3 input images or a saved item use `nano-banana`.<br/>
         /// - `flux-2-klein` - from 5 credits/image<br/>
         ///   - Supported resolutions: 640px, 1k, 2k<br/>
         ///   - Available for tiers: free, creator, pro, business<br/>

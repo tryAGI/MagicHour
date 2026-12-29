@@ -6,7 +6,7 @@ namespace MagicHour
     {
         /// <summary>
         /// AI Face Editor<br/>
-        /// Edit facial features in one image. Each request costs 1 credit, even when you adjust several settings. The maximum output resolution depends on your account access. A qualifying credit pack gives Basic accounts Creator-level limits. See [Magic Hour API Pricing](https://docs.magichour.ai/billing/overview) for credit and access details.
+        /// Edit facial features of an image using AI. Each edit costs 1 frame. The height/width of the output image depends on your subscription. Please refer to our [pricing](https://magichour.ai/pricing) page for more details
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -56,7 +56,7 @@ namespace MagicHour
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// AI Face Editor<br/>
-        /// Edit facial features in one image. Each request costs 1 credit, even when you adjust several settings. The maximum output resolution depends on your account access. A qualifying credit pack gives Basic accounts Creator-level limits. See [Magic Hour API Pricing](https://docs.magichour.ai/billing/overview) for credit and access details.
+        /// Edit facial features of an image using AI. Each edit costs 1 frame. The height/width of the output image depends on your subscription. Please refer to our [pricing](https://magichour.ai/pricing) page for more details
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -106,7 +106,7 @@ namespace MagicHour
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// AI Face Editor<br/>
-        /// Edit facial features in one image. Each request costs 1 credit, even when you adjust several settings. The maximum output resolution depends on your account access. A qualifying credit pack gives Basic accounts Creator-level limits. See [Magic Hour API Pricing](https://docs.magichour.ai/billing/overview) for credit and access details.
+        /// Edit facial features of an image using AI. Each edit costs 1 frame. The height/width of the output image depends on your subscription. Please refer to our [pricing](https://magichour.ai/pricing) page for more details
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>

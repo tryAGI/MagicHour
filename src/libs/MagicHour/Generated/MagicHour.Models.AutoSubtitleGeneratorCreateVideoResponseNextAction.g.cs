@@ -8,7 +8,7 @@ namespace MagicHour
     /// - `check_balance`: A refill is processing. Check `GET /v1/account`.<br/>
     /// - `update_payment_method`: Open the billing link in `message`, update the payment method in Auto Reload, and turn it back on.<br/>
     /// - `buy_credits`: The monthly limit blocked this refill. Use the billing link in `message` to buy a one-time credit pack.<br/>
-    /// Resubmit the same request once `GET /v1/account` reports enough `credits` to cover the rejection's `credits_required`. If the rejection omits that field, estimate the same request first.
+    /// Resubmit the same request, including any `model` and `resolution` from the rejection, once `GET /v1/account` reports enough `credits` to cover the rejection's `credits_required`. If the rejection omits that field, estimate the same request first.
     /// </summary>
     public sealed partial class AutoSubtitleGeneratorCreateVideoResponseNextAction
     {
