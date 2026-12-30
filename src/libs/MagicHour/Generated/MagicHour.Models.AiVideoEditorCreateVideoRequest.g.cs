@@ -36,12 +36,12 @@ namespace MagicHour
         public required float EndSeconds { get; set; }
 
         /// <summary>
-        /// The AI model to use for video editing. Defaults to `ltx-2.5` on free tiers and `gemini-omni-1.2` on paid tiers.<br/>
-        /// * `gemini-omni-1.2`: Best for precise clips up to 15s, references, and high-resolution output. Requires a paid tier.<br/>
-        /// * `wan-3.0`: High-quality video with native audio, long clips, and end-frame control. Requires a paid tier.<br/>
-        /// * `happywan`: Clips up to 45 seconds with native audio and end-frame control. Requires a paid tier.<br/>
+        /// Defaults to `gemini-omni-1.2` with a paid plan, a qualifying credit pack purchase or a successful Auto Reload. Otherwise, the default is `ltx-2.5`.<br/>
+        /// * `gemini-omni-1.2`: Best for precise clips up to 15s, references, and high-resolution output. Requires Creator-level model access or higher.<br/>
+        /// * `wan-3.0`: High-quality video with native audio, long clips, and end-frame control. Requires Creator-level model access or higher.<br/>
+        /// * `happywan`: Clips up to 45 seconds with native audio and end-frame control. Requires Creator-level model access or higher.<br/>
         /// * `ltx-2.5`: Fastest for general scenes, long clips, audio, and rapid iteration.<br/>
-        /// * `kling-4.0`: Create cinematic videos with image and video references and optional audio. Requires a paid tier.<br/>
+        /// * `kling-4.0`: Create cinematic videos with image and video references and optional audio. Requires Creator-level model access or higher.<br/>
         /// Example: ltx-2.5
         /// </summary>
         /// <example>ltx-2.5</example>
@@ -50,7 +50,7 @@ namespace MagicHour
         public global::MagicHour.AiVideoEditorCreateVideoRequestModel? Model { get; set; }
 
         /// <summary>
-        /// Output resolution. Defaults to `480p` for free tier and `720p` for paid. Supported per model: `gemini-omni-1.2`: 360p, 720p, 1080p, 4k; `wan-3.0`: 480p, 720p, 1080p; `happywan`: 480p, 720p, 1080p; `ltx-2.5`: 480p, 720p, 1080p; `kling-4.0`: 720p, 1080p.<br/>
+        /// Defaults to `720p` with a paid plan, a qualifying credit pack purchase or a successful Auto Reload. Otherwise, the default is `480p`. If that resolution is unavailable for the selected model, the API uses the lowest resolution available to your account for that model. Supported per model: `gemini-omni-1.2`: 360p, 720p, 1080p, 4k; `wan-3.0`: 480p, 720p, 1080p; `happywan`: 480p, 720p, 1080p; `ltx-2.5`: 480p, 720p, 1080p; `kling-4.0`: 720p, 1080p.<br/>
         /// Example: 480p
         /// </summary>
         /// <example>480p</example>
@@ -107,16 +107,16 @@ namespace MagicHour
         /// Example: 0
         /// </param>
         /// <param name="model">
-        /// The AI model to use for video editing. Defaults to `ltx-2.5` on free tiers and `gemini-omni-1.2` on paid tiers.<br/>
-        /// * `gemini-omni-1.2`: Best for precise clips up to 15s, references, and high-resolution output. Requires a paid tier.<br/>
-        /// * `wan-3.0`: High-quality video with native audio, long clips, and end-frame control. Requires a paid tier.<br/>
-        /// * `happywan`: Clips up to 45 seconds with native audio and end-frame control. Requires a paid tier.<br/>
+        /// Defaults to `gemini-omni-1.2` with a paid plan, a qualifying credit pack purchase or a successful Auto Reload. Otherwise, the default is `ltx-2.5`.<br/>
+        /// * `gemini-omni-1.2`: Best for precise clips up to 15s, references, and high-resolution output. Requires Creator-level model access or higher.<br/>
+        /// * `wan-3.0`: High-quality video with native audio, long clips, and end-frame control. Requires Creator-level model access or higher.<br/>
+        /// * `happywan`: Clips up to 45 seconds with native audio and end-frame control. Requires Creator-level model access or higher.<br/>
         /// * `ltx-2.5`: Fastest for general scenes, long clips, audio, and rapid iteration.<br/>
-        /// * `kling-4.0`: Create cinematic videos with image and video references and optional audio. Requires a paid tier.<br/>
+        /// * `kling-4.0`: Create cinematic videos with image and video references and optional audio. Requires Creator-level model access or higher.<br/>
         /// Example: ltx-2.5
         /// </param>
         /// <param name="resolution">
-        /// Output resolution. Defaults to `480p` for free tier and `720p` for paid. Supported per model: `gemini-omni-1.2`: 360p, 720p, 1080p, 4k; `wan-3.0`: 480p, 720p, 1080p; `happywan`: 480p, 720p, 1080p; `ltx-2.5`: 480p, 720p, 1080p; `kling-4.0`: 720p, 1080p.<br/>
+        /// Defaults to `720p` with a paid plan, a qualifying credit pack purchase or a successful Auto Reload. Otherwise, the default is `480p`. If that resolution is unavailable for the selected model, the API uses the lowest resolution available to your account for that model. Supported per model: `gemini-omni-1.2`: 360p, 720p, 1080p, 4k; `wan-3.0`: 480p, 720p, 1080p; `happywan`: 480p, 720p, 1080p; `ltx-2.5`: 480p, 720p, 1080p; `kling-4.0`: 720p, 1080p.<br/>
         /// Example: 480p
         /// </param>
         /// <param name="references">

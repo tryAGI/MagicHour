@@ -36,7 +36,7 @@ namespace MagicHour
         public required float EndSeconds { get; set; }
 
         /// <summary>
-        /// Output video resolution. Defaults to `720p` on paid tiers and `480p` on free tiers.<br/>
+        /// Defaults to `720p` with a paid plan, a qualifying credit pack purchase or a successful Auto Reload. Otherwise, the default is `480p`.<br/>
         /// Example: 480p
         /// </summary>
         /// <example>480p</example>
@@ -84,7 +84,7 @@ namespace MagicHour
         /// Example: 0
         /// </param>
         /// <param name="resolution">
-        /// Output video resolution. Defaults to `720p` on paid tiers and `480p` on free tiers.<br/>
+        /// Defaults to `720p` with a paid plan, a qualifying credit pack purchase or a successful Auto Reload. Otherwise, the default is `480p`.<br/>
         /// Example: 480p
         /// </param>
         /// <param name="style">
