@@ -45,7 +45,9 @@ namespace MagicHour
 
         /// <summary>
         /// AI Voice Generator<br/>
-        /// Generate speech from text. Each character costs 0.1 credits. The cost is rounded up to the nearest whole number.
+        /// Generate speech from text. Each character costs 0.1 credits. The cost is rounded up to the nearest whole number.<br/>
+        /// `style.prompt` (1 to 10000 characters) and `style.voice_name` (`voices[].id` from `GET /v1/voices`) are required.<br/>
+        /// POST returns `id` and `credits_charged`. Call `GET /v1/audio-projects/{id}` with your bearer token. When `status` is `complete`, use `downloads[].url` before `downloads[].expires_at`.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -92,7 +94,9 @@ namespace MagicHour
         }
         /// <summary>
         /// AI Voice Generator<br/>
-        /// Generate speech from text. Each character costs 0.1 credits. The cost is rounded up to the nearest whole number.
+        /// Generate speech from text. Each character costs 0.1 credits. The cost is rounded up to the nearest whole number.<br/>
+        /// `style.prompt` (1 to 10000 characters) and `style.voice_name` (`voices[].id` from `GET /v1/voices`) are required.<br/>
+        /// POST returns `id` and `credits_charged`. Call `GET /v1/audio-projects/{id}` with your bearer token. When `status` is `complete`, use `downloads[].url` before `downloads[].expires_at`.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>
@@ -734,7 +738,9 @@ namespace MagicHour
         }
         /// <summary>
         /// AI Voice Generator<br/>
-        /// Generate speech from text. Each character costs 0.1 credits. The cost is rounded up to the nearest whole number.
+        /// Generate speech from text. Each character costs 0.1 credits. The cost is rounded up to the nearest whole number.<br/>
+        /// `style.prompt` (1 to 10000 characters) and `style.voice_name` (`voices[].id` from `GET /v1/voices`) are required.<br/>
+        /// POST returns `id` and `credits_charged`. Call `GET /v1/audio-projects/{id}` with your bearer token. When `status` is `complete`, use `downloads[].url` before `downloads[].expires_at`.
         /// </summary>
         /// <param name="idempotencyKey">
         /// A unique string for this request, such as a UUID. Sending the same key again within 24 hours returns the original project instead of creating and charging for a new one. A key applies across all video, image, and audio endpoints on your account, so use a new key for every project.<br/>

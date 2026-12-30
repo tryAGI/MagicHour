@@ -42,7 +42,7 @@ namespace MagicHour
         public required double EndSeconds { get; set; }
 
         /// <summary>
-        /// Defaults to kling-3.0 on paid plans and ltx-2.5 on free plans.<br/>
+        /// Defaults to kling-3.0 with a paid plan, a qualifying credit pack purchase or a successful Auto Reload. Otherwise, the default is ltx-2.5.<br/>
         /// Example: ltx-2.5
         /// </summary>
         /// <example>ltx-2.5</example>
@@ -51,7 +51,7 @@ namespace MagicHour
         public global::MagicHour.AiUgcAdCreateVideoRequestModel? Model { get; set; }
 
         /// <summary>
-        /// Defaults to 720p on paid plans and 480p on free plans. Unsupported model/resolution combinations and resolutions unavailable for your plan are rejected.<br/>
+        /// Defaults to 720p with a paid plan, a qualifying credit pack purchase or a successful Auto Reload. Otherwise, the default is 480p. The API rejects resolutions unavailable for your model or account.<br/>
         /// Example: 480p
         /// </summary>
         /// <example>480p</example>
@@ -86,11 +86,11 @@ namespace MagicHour
         /// Example: 4
         /// </param>
         /// <param name="model">
-        /// Defaults to kling-3.0 on paid plans and ltx-2.5 on free plans.<br/>
+        /// Defaults to kling-3.0 with a paid plan, a qualifying credit pack purchase or a successful Auto Reload. Otherwise, the default is ltx-2.5.<br/>
         /// Example: ltx-2.5
         /// </param>
         /// <param name="resolution">
-        /// Defaults to 720p on paid plans and 480p on free plans. Unsupported model/resolution combinations and resolutions unavailable for your plan are rejected.<br/>
+        /// Defaults to 720p with a paid plan, a qualifying credit pack purchase or a successful Auto Reload. Otherwise, the default is 480p. The API rejects resolutions unavailable for your model or account.<br/>
         /// Example: 480p
         /// </param>
 #if NET7_0_OR_GREATER

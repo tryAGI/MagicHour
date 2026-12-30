@@ -4,7 +4,7 @@
 namespace MagicHour
 {
     /// <summary>
-    /// Defaults to kling-3.0 on paid plans and ltx-2.5 on free plans.<br/>
+    /// Defaults to kling-3.0 with a paid plan, a qualifying credit pack purchase or a successful Auto Reload. Otherwise, the default is ltx-2.5.<br/>
     /// Example: ltx-2.5
     /// </summary>
     public enum AiUgcAdCreateVideoRequestModel
