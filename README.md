@@ -13,11 +13,27 @@
 - Support .Net Framework/.Net Standard 2.0
 
 ### Usage
+
+Install the package in your .NET project with `dotnet add package MagicHour`.
+Create a key in [Magic Hour’s API Keys tab](https://magichour.ai/developer?tab=api-keys) and set `MAGICHOUR_API_KEY` on your server.
+
 ```csharp
+using System;
 using MagicHour;
+
+var apiKey = Environment.GetEnvironmentVariable("MAGICHOUR_API_KEY");
+if (string.IsNullOrWhiteSpace(apiKey))
+    throw new InvalidOperationException("Set MAGICHOUR_API_KEY on the server.");
 
 using var client = new MagicHourClient(apiKey);
 ```
+
+Video generation uses credits. Save `response.Id` as soon as `TextToVideoCreateVideoAsync` returns.
+If polling times out, use `await client.VideoProjects.VideoProjectsGetDetailsAsync(id: savedId)` with that ID.
+Submitting the prompt again can spend credits twice.
+
+While the status is `Queued` or `Rendering`, check again after a short delay. Stop on `Error` or `Canceled`.
+On `Complete`, check that `Downloads` has an entry and fetch its `Url` before `ExpiresAt`.
 
 <!-- EXAMPLES:START -->
 <!-- EXAMPLES:END -->
