@@ -131,10 +131,22 @@ namespace MagicHour
         ///   - Supported resolutions: 640px, 1k, 2k, 4k<br/>
         ///   - Available for tiers: creator, pro, business<br/>
         ///   - Max additional input images: 9<br/>
+        /// - `gpt-image-2.6-sunburst` - from 100 credits/image<br/>
+        ///   - Supported resolutions: 1k<br/>
+        ///   - Available for tiers: creator, pro, business<br/>
+        ///   - Max additional input images: 4<br/>
         /// - `krea-2` - from 10 credits/image<br/>
         ///   - Supported resolutions: 640px, 1k<br/>
         ///   - Available for tiers: free, creator, pro, business<br/>
         ///   - Max additional input images: 1<br/>
+        /// - `mai-image-2.7` - from 75 credits/image<br/>
+        ///   - Supported resolutions: 1k<br/>
+        ///   - Available for tiers: creator, pro, business<br/>
+        ///   - Max additional input images: 4<br/>
+        /// - `mai-image-2.7-flash` - from 25 credits/image<br/>
+        ///   - Supported resolutions: 1k<br/>
+        ///   - Available for tiers: creator, pro, business<br/>
+        ///   - Max additional input images: 4<br/>
         /// - `nano-banana` - from 50 credits/image<br/>
         ///   - Supported resolutions: 640px, 1k<br/>
         ///   - Available for tiers: creator, pro, business<br/>
@@ -186,7 +198,7 @@ namespace MagicHour
         /// Example: flux-2-klein
         /// </param>
         /// <param name="aspectRatio">
-        /// The aspect ratio of the output image(s). If not specified, defaults to `auto`. Ignored for `krea-2` and `flux-2-klein` when an input image is provided; the output keeps the source image's aspect ratio.<br/>
+        /// The aspect ratio of the output image(s). If not specified, defaults to `auto`. Ignored for `flux-2-klein`, `krea-2`, `mai-image-2.7`, and `mai-image-2.7-flash` when an input image is provided; the output keeps the source image's aspect ratio.<br/>
         /// Example: 1:1
         /// </param>
         /// <param name="resolution">
@@ -202,7 +214,10 @@ namespace MagicHour
         /// - `flux-3-klein` - 640px, 1k, 2k<br/>
         /// - `gpt-image-2` - 640px, 1k, 2k, 4k<br/>
         /// - `gpt-image-2.5-flare` - 640px, 1k, 2k, 4k<br/>
+        /// - `gpt-image-2.6-sunburst` - 1k<br/>
         /// - `krea-2` - 640px, 1k<br/>
+        /// - `mai-image-2.7` - 1k<br/>
+        /// - `mai-image-2.7-flash` - 1k<br/>
         /// - `nano-banana` - 640px, 1k<br/>
         /// - `nano-banana-2` - 640px, 1k, 2k, 4k<br/>
         /// - `nano-banana-2-lite` - 640px, 1k<br/>

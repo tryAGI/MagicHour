@@ -23,10 +23,22 @@ namespace MagicHour
     ///   - Supported resolutions: 640px, 1k, 2k, 4k<br/>
     ///   - Available for tiers: creator, pro, business<br/>
     ///   - Max additional input images: 9<br/>
+    /// - `gpt-image-2.6-sunburst` - from 100 credits/image<br/>
+    ///   - Supported resolutions: 1k<br/>
+    ///   - Available for tiers: creator, pro, business<br/>
+    ///   - Max additional input images: 4<br/>
     /// - `krea-2` - from 10 credits/image<br/>
     ///   - Supported resolutions: 640px, 1k<br/>
     ///   - Available for tiers: free, creator, pro, business<br/>
     ///   - Max additional input images: 1<br/>
+    /// - `mai-image-2.7` - from 75 credits/image<br/>
+    ///   - Supported resolutions: 1k<br/>
+    ///   - Available for tiers: creator, pro, business<br/>
+    ///   - Max additional input images: 4<br/>
+    /// - `mai-image-2.7-flash` - from 25 credits/image<br/>
+    ///   - Supported resolutions: 1k<br/>
+    ///   - Available for tiers: creator, pro, business<br/>
+    ///   - Max additional input images: 4<br/>
     /// - `nano-banana` - from 50 credits/image<br/>
     ///   - Supported resolutions: 640px, 1k<br/>
     ///   - Available for tiers: creator, pro, business<br/>
@@ -102,7 +114,19 @@ namespace MagicHour
         /// <summary>
         ///
         /// </summary>
+        GptImage26Sunburst,
+        /// <summary>
+        ///
+        /// </summary>
         Krea2,
+        /// <summary>
+        ///
+        /// </summary>
+        MaiImage27,
+        /// <summary>
+        ///
+        /// </summary>
+        MaiImage27Flash,
         /// <summary>
         ///
         /// </summary>
@@ -170,7 +194,10 @@ namespace MagicHour
                 AiImageEditorCreateImageRequestModel.Flux3Klein => "flux-3-klein",
                 AiImageEditorCreateImageRequestModel.GptImage2 => "gpt-image-2",
                 AiImageEditorCreateImageRequestModel.GptImage25Flare => "gpt-image-2.5-flare",
+                AiImageEditorCreateImageRequestModel.GptImage26Sunburst => "gpt-image-2.6-sunburst",
                 AiImageEditorCreateImageRequestModel.Krea2 => "krea-2",
+                AiImageEditorCreateImageRequestModel.MaiImage27 => "mai-image-2.7",
+                AiImageEditorCreateImageRequestModel.MaiImage27Flash => "mai-image-2.7-flash",
                 AiImageEditorCreateImageRequestModel.NanoBanana => "nano-banana",
                 AiImageEditorCreateImageRequestModel.NanoBanana2 => "nano-banana-2",
                 AiImageEditorCreateImageRequestModel.NanoBanana2Lite => "nano-banana-2-lite",
@@ -198,7 +225,10 @@ namespace MagicHour
                 "flux-3-klein" => AiImageEditorCreateImageRequestModel.Flux3Klein,
                 "gpt-image-2" => AiImageEditorCreateImageRequestModel.GptImage2,
                 "gpt-image-2.5-flare" => AiImageEditorCreateImageRequestModel.GptImage25Flare,
+                "gpt-image-2.6-sunburst" => AiImageEditorCreateImageRequestModel.GptImage26Sunburst,
                 "krea-2" => AiImageEditorCreateImageRequestModel.Krea2,
+                "mai-image-2.7" => AiImageEditorCreateImageRequestModel.MaiImage27,
+                "mai-image-2.7-flash" => AiImageEditorCreateImageRequestModel.MaiImage27Flash,
                 "nano-banana" => AiImageEditorCreateImageRequestModel.NanoBanana,
                 "nano-banana-2" => AiImageEditorCreateImageRequestModel.NanoBanana2,
                 "nano-banana-2-lite" => AiImageEditorCreateImageRequestModel.NanoBanana2Lite,
